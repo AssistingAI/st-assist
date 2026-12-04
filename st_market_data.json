@@ -1,374 +1,374 @@
 {
  "000010": {
   "name": "*ST美丽",
-  "price": 0.91,
-  "prev_close": 0.86,
-  "market_cap_yi": 10.46
+  "price": 0.92,
+  "prev_close": 0.92,
+  "market_cap_yi": 10.58
  },
  "000056": {
   "name": "*ST皇庭",
-  "price": 1.91,
-  "prev_close": 1.74,
-  "market_cap_yi": 22.59
+  "price": 1.99,
+  "prev_close": 1.99,
+  "market_cap_yi": 23.53
  },
  "000078": {
   "name": "ST海王",
-  "price": 1.15,
-  "prev_close": 1.13,
-  "market_cap_yi": 30.26
+  "price": 1.16,
+  "prev_close": 1.16,
+  "market_cap_yi": 30.52
  },
  "000488": {
   "name": "ST晨鸣",
-  "price": 1.57,
-  "prev_close": 1.48,
-  "market_cap_yi": 46.18
+  "price": 1.72,
+  "prev_close": 1.72,
+  "market_cap_yi": 50.59
  },
  "000609": {
   "name": "*ST中迪",
-  "price": 8.28,
-  "prev_close": 7.95,
-  "market_cap_yi": 24.78
+  "price": 8.58,
+  "prev_close": 8.58,
+  "market_cap_yi": 25.68
  },
  "000610": {
   "name": "*ST西旅",
-  "price": 6.16,
-  "prev_close": 5.94,
-  "market_cap_yi": 14.58
+  "price": 6.52,
+  "prev_close": 6.52,
+  "market_cap_yi": 15.44
  },
  "000615": {
   "name": "*ST美谷",
-  "price": 2.93,
-  "prev_close": 2.72,
-  "market_cap_yi": 52.37
+  "price": 3.09,
+  "prev_close": 3.09,
+  "market_cap_yi": 55.23
  },
  "000632": {
   "name": "ST三木",
-  "price": 2.86,
-  "prev_close": 2.74,
-  "market_cap_yi": 13.31
+  "price": 2.96,
+  "prev_close": 2.96,
+  "market_cap_yi": 13.78
  },
  "000639": {
   "name": "ST西王",
-  "price": 1.45,
-  "prev_close": 1.41,
-  "market_cap_yi": 15.65
+  "price": 1.56,
+  "prev_close": 1.56,
+  "market_cap_yi": 16.84
  },
  "000669": {
   "name": "ST金鸿",
-  "price": 3.47,
-  "prev_close": 3.38,
-  "market_cap_yi": 23.61
+  "price": 3.37,
+  "prev_close": 3.37,
+  "market_cap_yi": 22.93
  },
  "000677": {
   "name": "ST海龙",
-  "price": 1.81,
-  "prev_close": 1.75,
-  "market_cap_yi": 15.64
- },
- "000698": {
-  "name": "ST沈化",
-  "price": 4.32,
-  "prev_close": 4.21,
-  "market_cap_yi": 35.4
+  "price": 1.77,
+  "prev_close": 1.77,
+  "market_cap_yi": 15.29
  },
  "000752": {
   "name": "*ST西发",
-  "price": 7.51,
-  "prev_close": 7.31,
-  "market_cap_yi": 19.81
+  "price": 8.08,
+  "prev_close": 8.08,
+  "market_cap_yi": 21.31
  },
  "000793": {
   "name": "ST华闻",
-  "price": 1.76,
+  "price": 1.72,
   "prev_close": 1.72,
-  "market_cap_yi": 77.33
+  "market_cap_yi": 75.58
  },
  "000820": {
   "name": "ST节能",
-  "price": 2.22,
-  "prev_close": 2.4,
-  "market_cap_yi": 14.35
+  "price": 2.24,
+  "prev_close": 2.24,
+  "market_cap_yi": 14.48
  },
  "000821": {
   "name": "ST京机",
-  "price": 5.98,
-  "prev_close": 5.62,
-  "market_cap_yi": 37.25
+  "price": 6.25,
+  "prev_close": 6.25,
+  "market_cap_yi": 38.93
  },
  "000826": {
   "name": "*ST启环",
-  "price": 1.04,
-  "prev_close": 1.1,
-  "market_cap_yi": 14.82
+  "price": 0.81,
+  "prev_close": 0.81,
+  "market_cap_yi": 11.55
  },
  "000838": {
   "name": "*ST发展",
-  "price": 1.39,
-  "prev_close": 1.44,
-  "market_cap_yi": 15.3
+  "price": 1.45,
+  "prev_close": 1.45,
+  "market_cap_yi": 15.96
+ },
+ "000877": {
+  "name": "ST天山",
+  "price": 2.72,
+  "prev_close": 2.72,
+  "market_cap_yi": 193.41
  },
  "000892": {
   "name": "ST欢瑞",
-  "price": 2.8,
-  "prev_close": 2.84,
-  "market_cap_yi": 27.47
+  "price": 3.37,
+  "prev_close": 3.37,
+  "market_cap_yi": 33.06
  },
  "000903": {
   "name": "ST云动",
-  "price": 1.41,
-  "prev_close": 1.36,
-  "market_cap_yi": 27.08
+  "price": 1.63,
+  "prev_close": 1.63,
+  "market_cap_yi": 31.3
  },
  "000909": {
   "name": "*ST数源",
-  "price": 4.4,
-  "prev_close": 4.31,
-  "market_cap_yi": 19.26
+  "price": 4.67,
+  "prev_close": 4.67,
+  "market_cap_yi": 20.44
  },
  "000911": {
   "name": "*ST广糖",
-  "price": 4.38,
-  "prev_close": 4.24,
-  "market_cap_yi": 17.53
+  "price": 4.65,
+  "prev_close": 4.65,
+  "market_cap_yi": 18.61
  },
  "000972": {
   "name": "*ST中基",
-  "price": 3.24,
-  "prev_close": 3.17,
-  "market_cap_yi": 24.99
+  "price": 3.52,
+  "prev_close": 3.52,
+  "market_cap_yi": 27.15
  },
  "002024": {
   "name": "ST易购",
-  "price": 1.05,
-  "prev_close": 1.03,
-  "market_cap_yi": 97.28
+  "price": 1.04,
+  "prev_close": 1.04,
+  "market_cap_yi": 96.35
  },
  "002055": {
   "name": "ST得润",
-  "price": 4.87,
-  "prev_close": 4.54,
-  "market_cap_yi": 29.44
+  "price": 5.01,
+  "prev_close": 5.01,
+  "market_cap_yi": 30.28
  },
  "002082": {
   "name": "ST万邦",
-  "price": 8.19,
-  "prev_close": 7.5,
-  "market_cap_yi": 50.1
+  "price": 8.35,
+  "prev_close": 8.35,
+  "market_cap_yi": 51.08
  },
  "002102": {
   "name": "ST能特",
-  "price": 2.44,
+  "price": 2.38,
   "prev_close": 2.38,
-  "market_cap_yi": 58.96
+  "market_cap_yi": 57.51
  },
  "002109": {
   "name": "ST兴化",
-  "price": 2.39,
-  "prev_close": 2.34,
-  "market_cap_yi": 30.5
+  "price": 2.5,
+  "prev_close": 2.5,
+  "market_cap_yi": 31.91
  },
  "002168": {
   "name": "ST惠程",
-  "price": 2.54,
-  "prev_close": 2.47,
-  "market_cap_yi": 19.92
+  "price": 2.61,
+  "prev_close": 2.61,
+  "market_cap_yi": 20.47
  },
  "002175": {
   "name": "*ST东智",
-  "price": 2.26,
-  "prev_close": 2.22,
-  "market_cap_yi": 29.72
+  "price": 2.35,
+  "prev_close": 2.35,
+  "market_cap_yi": 30.9
  },
  "002193": {
   "name": "ST如意",
-  "price": 3.45,
-  "prev_close": 3.33,
-  "market_cap_yi": 9.03
+  "price": 3.5,
+  "prev_close": 3.5,
+  "market_cap_yi": 9.16
  },
  "002198": {
   "name": "ST嘉应",
-  "price": 2.78,
-  "prev_close": 2.64,
-  "market_cap_yi": 14.11
+  "price": 2.87,
+  "prev_close": 2.87,
+  "market_cap_yi": 14.57
  },
  "002207": {
   "name": "*ST准油",
-  "price": 4.99,
-  "prev_close": 4.77,
-  "market_cap_yi": 13.08
+  "price": 5.12,
+  "prev_close": 5.12,
+  "market_cap_yi": 13.42
  },
  "002211": {
   "name": "ST宏达",
-  "price": 3.12,
-  "prev_close": 2.99,
-  "market_cap_yi": 13.49
+  "price": 3.22,
+  "prev_close": 3.22,
+  "market_cap_yi": 13.93
  },
  "002217": {
   "name": "ST合力泰",
-  "price": 1.16,
-  "prev_close": 1.11,
-  "market_cap_yi": 86.76
+  "price": 1.2,
+  "prev_close": 1.2,
+  "market_cap_yi": 89.75
  },
  "002227": {
   "name": "*ST特迅",
-  "price": 5.1,
-  "prev_close": 4.82,
-  "market_cap_yi": 12.64
+  "price": 5.26,
+  "prev_close": 5.26,
+  "market_cap_yi": 13.03
  },
  "002305": {
   "name": "*ST南置",
-  "price": 1.82,
-  "prev_close": 1.65,
-  "market_cap_yi": 31.56
+  "price": 1.95,
+  "prev_close": 1.95,
+  "market_cap_yi": 33.82
  },
  "002306": {
   "name": "ST云网",
-  "price": 1.34,
-  "prev_close": 1.28,
-  "market_cap_yi": 11.65
+  "price": 1.39,
+  "prev_close": 1.39,
+  "market_cap_yi": 12.09
  },
  "002323": {
   "name": "*ST雅博",
-  "price": 1.16,
-  "prev_close": 1.14,
-  "market_cap_yi": 24.6
+  "price": 1.21,
+  "prev_close": 1.21,
+  "market_cap_yi": 25.66
  },
  "002360": {
   "name": "ST同德",
-  "price": 3.76,
-  "prev_close": 3.7,
-  "market_cap_yi": 15.11
+  "price": 4.04,
+  "prev_close": 4.04,
+  "market_cap_yi": 16.23
  },
  "002424": {
   "name": "ST百灵",
-  "price": 3.69,
-  "prev_close": 3.58,
-  "market_cap_yi": 51.13
+  "price": 3.87,
+  "prev_close": 3.87,
+  "market_cap_yi": 53.62
  },
  "002431": {
   "name": "ST棕榈",
-  "price": 1.09,
-  "prev_close": 1.06,
-  "market_cap_yi": 19.65
+  "price": 1.18,
+  "prev_close": 1.18,
+  "market_cap_yi": 21.27
  },
  "002485": {
   "name": "ST雪发",
-  "price": 4.72,
-  "prev_close": 4.42,
-  "market_cap_yi": 25.68
+  "price": 4.45,
+  "prev_close": 4.45,
+  "market_cap_yi": 24.21
  },
  "002501": {
   "name": "*ST利源",
-  "price": 1.07,
-  "prev_close": 1.05,
-  "market_cap_yi": 37.98
+  "price": 1.11,
+  "prev_close": 1.11,
+  "market_cap_yi": 39.41
  },
  "002512": {
   "name": "ST达华",
-  "price": 3.28,
-  "prev_close": 3.11,
-  "market_cap_yi": 36.16
+  "price": 3.72,
+  "prev_close": 3.72,
+  "market_cap_yi": 41.01
  },
  "002514": {
   "name": "*ST宝馨",
-  "price": 2.03,
-  "prev_close": 1.95,
-  "market_cap_yi": 14.62
+  "price": 2.15,
+  "prev_close": 2.15,
+  "market_cap_yi": 15.48
  },
  "002528": {
   "name": "*ST英飞",
-  "price": 5.23,
-  "prev_close": 5.11,
-  "market_cap_yi": 62.69
+  "price": 5.7,
+  "prev_close": 5.7,
+  "market_cap_yi": 68.32
  },
  "002538": {
   "name": "ST司特",
-  "price": 5.74,
-  "prev_close": 5.57,
-  "market_cap_yi": 48.99
+  "price": 5.72,
+  "prev_close": 5.72,
+  "market_cap_yi": 48.82
  },
  "002542": {
   "name": "*ST中岩",
-  "price": 1.12,
-  "prev_close": 1.09,
-  "market_cap_yi": 20.23
+  "price": 1.38,
+  "prev_close": 1.38,
+  "market_cap_yi": 24.92
  },
  "002547": {
   "name": "*ST春兴",
-  "price": 1.58,
-  "prev_close": 1.5,
-  "market_cap_yi": 17.82
+  "price": 1.72,
+  "prev_close": 1.72,
+  "market_cap_yi": 19.4
  },
  "002569": {
   "name": "*ST步森",
-  "price": 11.29,
-  "prev_close": 10.28,
-  "market_cap_yi": 16.26
+  "price": 10.8,
+  "prev_close": 10.8,
+  "market_cap_yi": 15.55
  },
  "002581": {
   "name": "*ST未名",
-  "price": 3.9,
-  "prev_close": 3.67,
-  "market_cap_yi": 25.73
+  "price": 4.24,
+  "prev_close": 4.24,
+  "market_cap_yi": 27.97
  },
  "002592": {
   "name": "ST八菱",
-  "price": 5.12,
-  "prev_close": 4.9,
-  "market_cap_yi": 14.55
+  "price": 5.24,
+  "prev_close": 5.24,
+  "market_cap_yi": 14.89
  },
  "002598": {
   "name": "ST章鼓",
-  "price": 6.38,
-  "prev_close": 6.13,
-  "market_cap_yi": 19.91
+  "price": 6.55,
+  "prev_close": 6.55,
+  "market_cap_yi": 20.44
  },
  "002620": {
   "name": "*ST瑞和",
-  "price": 4.68,
-  "prev_close": 4.57,
-  "market_cap_yi": 17.67
+  "price": 5.14,
+  "prev_close": 5.14,
+  "market_cap_yi": 19.4
  },
  "002630": {
   "name": "*ST华西",
-  "price": 1.82,
+  "price": 1.73,
   "prev_close": 1.73,
-  "market_cap_yi": 21.49
+  "market_cap_yi": 20.43
  },
  "002634": {
   "name": "*ST棒杰",
-  "price": 2.98,
-  "prev_close": 2.98,
-  "market_cap_yi": 13.69
+  "price": 3.29,
+  "prev_close": 3.29,
+  "market_cap_yi": 15.11
  },
  "002650": {
   "name": "ST加加",
-  "price": 5.9,
-  "prev_close": 5.72,
-  "market_cap_yi": 65.32
+  "price": 6.2,
+  "prev_close": 6.2,
+  "market_cap_yi": 68.64
  },
  "002667": {
   "name": "*ST威领",
-  "price": 18.85,
-  "prev_close": 17.14,
-  "market_cap_yi": 49.12
+  "price": 23.11,
+  "prev_close": 23.11,
+  "market_cap_yi": 60.22
  },
  "002689": {
   "name": "ST远智",
-  "price": 3.19,
-  "prev_close": 3.09,
-  "market_cap_yi": 33.28
+  "price": 3.49,
+  "prev_close": 3.49,
+  "market_cap_yi": 36.41
  },
  "002691": {
   "name": "*ST冀凯",
-  "price": 3.38,
-  "prev_close": 3.19,
-  "market_cap_yi": 11.49
+  "price": 3.51,
+  "prev_close": 3.51,
+  "market_cap_yi": 11.93
  },
  "002694": {
   "name": "*ST顾地",
   "price": 2.8,
-  "prev_close": 2.89,
+  "prev_close": 2.8,
   "market_cap_yi": 21.37
  },
  "002717": {
@@ -379,69 +379,69 @@
  },
  "002719": {
   "name": "ST麦趣",
-  "price": 4.52,
-  "prev_close": 4.33,
-  "market_cap_yi": 7.87
+  "price": 4.65,
+  "prev_close": 4.65,
+  "market_cap_yi": 8.1
  },
  "002726": {
   "name": "ST龙大",
-  "price": 1.55,
-  "prev_close": 1.56,
-  "market_cap_yi": 21.1
+  "price": 1.47,
+  "prev_close": 1.47,
+  "market_cap_yi": 20.01
  },
  "002743": {
   "name": "ST富煌",
-  "price": 3.64,
-  "prev_close": 3.52,
-  "market_cap_yi": 15.84
+  "price": 3.78,
+  "prev_close": 3.78,
+  "market_cap_yi": 16.45
  },
  "002759": {
   "name": "ST天际",
-  "price": 9.08,
-  "prev_close": 8.53,
-  "market_cap_yi": 45.53
+  "price": 9.89,
+  "prev_close": 9.89,
+  "market_cap_yi": 49.59
  },
  "002789": {
   "name": "*ST建艺",
-  "price": 7.53,
-  "prev_close": 7.66,
-  "market_cap_yi": 12.02
+  "price": 7.31,
+  "prev_close": 7.31,
+  "market_cap_yi": 11.67
  },
  "002816": {
   "name": "*ST和科",
-  "price": 12.67,
-  "prev_close": 11.52,
-  "market_cap_yi": 12.67
+  "price": 14.81,
+  "prev_close": 14.81,
+  "market_cap_yi": 14.81
  },
  "002822": {
   "name": "ST中装",
-  "price": 2.54,
-  "prev_close": 2.36,
-  "market_cap_yi": 49.53
+  "price": 2.73,
+  "prev_close": 2.73,
+  "market_cap_yi": 53.23
  },
  "002856": {
   "name": "*ST美芝",
-  "price": 15.05,
-  "prev_close": 14.68,
-  "market_cap_yi": 20.36
+  "price": 15.62,
+  "prev_close": 15.62,
+  "market_cap_yi": 21.14
  },
  "002883": {
   "name": "*ST中设",
-  "price": 7.23,
-  "prev_close": 6.9,
-  "market_cap_yi": 11.29
+  "price": 7.85,
+  "prev_close": 7.85,
+  "market_cap_yi": 12.26
  },
  "002932": {
   "name": "*ST明德",
-  "price": 14.4,
-  "prev_close": 14.02,
-  "market_cap_yi": 33.48
+  "price": 15.24,
+  "prev_close": 15.24,
+  "market_cap_yi": 35.44
  },
  "002977": {
   "name": "*ST天箭",
-  "price": 14.94,
-  "prev_close": 13.91,
-  "market_cap_yi": 17.95
+  "price": 15.52,
+  "prev_close": 15.52,
+  "market_cap_yi": 18.64
  },
  "200016": {
   "name": "*ST康佳B",
@@ -451,687 +451,687 @@
  },
  "200056": {
   "name": "*ST皇庭B",
-  "price": 0.48,
+  "price": 0.44,
   "prev_close": 0.44,
-  "market_cap_yi": 5.68
+  "market_cap_yi": 5.2
  },
  "200488": {
   "name": "ST晨鸣B",
-  "price": 0.4,
-  "prev_close": 0.36,
-  "market_cap_yi": 11.77
+  "price": 0.45,
+  "prev_close": 0.45,
+  "market_cap_yi": 13.24
  },
  "300010": {
   "name": "ST豆神",
   "price": 3.93,
-  "prev_close": 3.82,
+  "prev_close": 3.93,
   "market_cap_yi": 81.22
  },
  "300020": {
   "name": "ST银江",
-  "price": 2.58,
-  "prev_close": 2.49,
-  "market_cap_yi": 20.5
+  "price": 2.66,
+  "prev_close": 2.66,
+  "market_cap_yi": 21.14
  },
  "300027": {
   "name": "ST华谊",
-  "price": 1.39,
-  "prev_close": 1.34,
-  "market_cap_yi": 38.57
+  "price": 1.35,
+  "prev_close": 1.35,
+  "market_cap_yi": 37.46
  },
  "300044": {
   "name": "*ST赛为",
-  "price": 3.12,
-  "prev_close": 3.42,
-  "market_cap_yi": 23.83
+  "price": 2.01,
+  "prev_close": 2.01,
+  "market_cap_yi": 15.35
  },
  "300068": {
   "name": "ST南都",
-  "price": 2.37,
-  "prev_close": 2.23,
-  "market_cap_yi": 21.29
+  "price": 2.42,
+  "prev_close": 2.42,
+  "market_cap_yi": 21.74
  },
  "300076": {
   "name": "*ST宁视",
-  "price": 3.3,
-  "prev_close": 3.16,
-  "market_cap_yi": 13.99
+  "price": 3.78,
+  "prev_close": 3.78,
+  "market_cap_yi": 16.03
  },
  "300081": {
   "name": "ST恒信",
-  "price": 2.99,
-  "prev_close": 2.89,
-  "market_cap_yi": 18.08
+  "price": 3.02,
+  "prev_close": 3.02,
+  "market_cap_yi": 18.26
  },
  "300087": {
   "name": "ST荃银",
-  "price": 4.54,
-  "prev_close": 4.42,
-  "market_cap_yi": 43.01
+  "price": 4.69,
+  "prev_close": 4.69,
+  "market_cap_yi": 44.43
  },
  "300091": {
   "name": "*ST金灵",
-  "price": 2.04,
+  "price": 2.0,
   "prev_close": 2.0,
-  "market_cap_yi": 57.98
+  "market_cap_yi": 56.84
  },
  "300123": {
   "name": "ST亚光",
-  "price": 3.65,
-  "prev_close": 3.52,
-  "market_cap_yi": 37.3
+  "price": 3.68,
+  "prev_close": 3.68,
+  "market_cap_yi": 37.6
  },
  "300147": {
   "name": "*ST香雪",
   "price": 5.93,
-  "prev_close": 5.67,
+  "prev_close": 5.93,
   "market_cap_yi": 39.21
  },
  "300152": {
   "name": "*ST动力",
-  "price": 1.13,
-  "prev_close": 1.08,
-  "market_cap_yi": 8.05
+  "price": 1.2,
+  "prev_close": 1.2,
+  "market_cap_yi": 8.55
  },
  "300167": {
   "name": "ST迪威迅",
-  "price": 2.81,
-  "prev_close": 2.66,
-  "market_cap_yi": 11.7
+  "price": 3.01,
+  "prev_close": 3.01,
+  "market_cap_yi": 12.53
  },
  "300173": {
   "name": "ST福能",
-  "price": 3.25,
-  "prev_close": 3.08,
-  "market_cap_yi": 23.88
+  "price": 3.55,
+  "prev_close": 3.55,
+  "market_cap_yi": 26.08
  },
  "300198": {
   "name": "*ST纳川",
-  "price": 1.66,
-  "prev_close": 1.6,
-  "market_cap_yi": 17.12
+  "price": 1.67,
+  "prev_close": 1.67,
+  "market_cap_yi": 17.23
  },
  "300205": {
   "name": "*ST天喻",
-  "price": 3.71,
-  "prev_close": 3.4,
-  "market_cap_yi": 15.96
+  "price": 4.06,
+  "prev_close": 4.06,
+  "market_cap_yi": 17.46
  },
  "300212": {
   "name": "*ST易录",
-  "price": 6.45,
-  "prev_close": 6.33,
-  "market_cap_yi": 46.43
+  "price": 7.14,
+  "prev_close": 7.14,
+  "market_cap_yi": 51.4
  },
  "300245": {
   "name": "ST天玑",
-  "price": 4.66,
-  "prev_close": 4.3,
-  "market_cap_yi": 14.22
+  "price": 5.04,
+  "prev_close": 5.04,
+  "market_cap_yi": 15.37
  },
  "300290": {
   "name": "ST荣科",
-  "price": 5.23,
-  "prev_close": 4.88,
-  "market_cap_yi": 33.46
+  "price": 5.12,
+  "prev_close": 5.12,
+  "market_cap_yi": 32.75
  },
  "300295": {
   "name": "*ST三六",
-  "price": 8.62,
-  "prev_close": 8.24,
-  "market_cap_yi": 16.34
+  "price": 8.73,
+  "prev_close": 8.73,
+  "market_cap_yi": 16.55
  },
  "300301": {
   "name": "ST长方",
-  "price": 2.93,
-  "prev_close": 2.66,
-  "market_cap_yi": 23.76
+  "price": 3.21,
+  "prev_close": 3.21,
+  "market_cap_yi": 26.03
  },
  "300326": {
   "name": "ST凯利",
-  "price": 6.52,
-  "prev_close": 6.32,
-  "market_cap_yi": 46.75
+  "price": 6.72,
+  "prev_close": 6.72,
+  "market_cap_yi": 48.18
  },
  "300338": {
   "name": "*ST开元",
-  "price": 1.86,
-  "prev_close": 1.88,
-  "market_cap_yi": 7.49
+  "price": 1.8,
+  "prev_close": 1.8,
+  "market_cap_yi": 7.25
  },
  "300352": {
   "name": "ST信源",
-  "price": 2.04,
-  "prev_close": 1.93,
-  "market_cap_yi": 29.58
- },
- "300366": {
-  "name": "ST创意",
-  "price": 5.79,
-  "prev_close": 5.43,
-  "market_cap_yi": 35.18
+  "price": 2.31,
+  "prev_close": 2.31,
+  "market_cap_yi": 33.49
  },
  "300385": {
   "name": "ST雪浪",
-  "price": 7.8,
-  "prev_close": 7.48,
-  "market_cap_yi": 25.99
+  "price": 7.91,
+  "prev_close": 7.91,
+  "market_cap_yi": 26.35
  },
  "300396": {
   "name": "ST迪瑞",
-  "price": 6.67,
-  "prev_close": 6.36,
-  "market_cap_yi": 18.19
+  "price": 6.9,
+  "prev_close": 6.9,
+  "market_cap_yi": 18.82
  },
  "300419": {
   "name": "ST浩丰",
-  "price": 4.23,
-  "prev_close": 3.91,
-  "market_cap_yi": 15.56
+  "price": 4.21,
+  "prev_close": 4.21,
+  "market_cap_yi": 15.48
  },
  "300430": {
   "name": "*ST益通",
-  "price": 3.29,
-  "prev_close": 3.11,
-  "market_cap_yi": 8.98
+  "price": 3.52,
+  "prev_close": 3.52,
+  "market_cap_yi": 9.61
  },
  "300460": {
   "name": "ST惠伦",
-  "price": 8.07,
-  "prev_close": 7.53,
-  "market_cap_yi": 22.66
+  "price": 8.97,
+  "prev_close": 8.97,
+  "market_cap_yi": 25.19
  },
  "300462": {
   "name": "ST华铭",
-  "price": 9.64,
-  "prev_close": 9.16,
-  "market_cap_yi": 17.47
+  "price": 10.03,
+  "prev_close": 10.03,
+  "market_cap_yi": 18.18
  },
  "300472": {
   "name": "ST新元",
-  "price": 5.15,
-  "prev_close": 4.96,
-  "market_cap_yi": 14.18
+  "price": 5.21,
+  "prev_close": 5.21,
+  "market_cap_yi": 14.34
  },
  "300477": {
   "name": "ST合纵",
-  "price": 1.94,
-  "prev_close": 1.8,
-  "market_cap_yi": 20.8
+  "price": 1.87,
+  "prev_close": 1.87,
+  "market_cap_yi": 20.05
  },
  "300500": {
   "name": "ST启设",
-  "price": 6.36,
-  "prev_close": 5.98,
-  "market_cap_yi": 11.06
+  "price": 7.09,
+  "prev_close": 7.09,
+  "market_cap_yi": 12.33
  },
  "300555": {
   "name": "ST路通",
-  "price": 10.46,
-  "prev_close": 10.07,
-  "market_cap_yi": 20.92
+  "price": 11.12,
+  "prev_close": 11.12,
+  "market_cap_yi": 22.24
  },
  "300594": {
   "name": "ST朗进",
-  "price": 11.74,
-  "prev_close": 11.03,
-  "market_cap_yi": 10.79
+  "price": 12.73,
+  "prev_close": 12.73,
+  "market_cap_yi": 11.7
+ },
+ "300663": {
+  "name": "ST科蓝",
+  "price": 6.08,
+  "prev_close": 6.08,
+  "market_cap_yi": 29.09
  },
  "300670": {
   "name": "ST大烨",
-  "price": 3.62,
-  "prev_close": 3.6,
-  "market_cap_yi": 11.47
+  "price": 4.06,
+  "prev_close": 4.06,
+  "market_cap_yi": 12.87
  },
  "300716": {
   "name": "*ST泉为",
-  "price": 11.73,
-  "prev_close": 11.45,
-  "market_cap_yi": 18.77
+  "price": 12.8,
+  "prev_close": 12.8,
+  "market_cap_yi": 20.48
  },
  "300831": {
   "name": "ST派瑞",
-  "price": 10.89,
-  "prev_close": 10.09,
-  "market_cap_yi": 34.85
+  "price": 11.29,
+  "prev_close": 11.29,
+  "market_cap_yi": 36.13
  },
  "301030": {
   "name": "*ST仕净",
-  "price": 4.08,
-  "prev_close": 4.04,
-  "market_cap_yi": 8.26
+  "price": 3.57,
+  "prev_close": 3.57,
+  "market_cap_yi": 7.23
  },
  "301117": {
   "name": "ST佳缘",
-  "price": 9.52,
-  "prev_close": 8.69,
-  "market_cap_yi": 17.22
+  "price": 10.46,
+  "prev_close": 10.46,
+  "market_cap_yi": 18.92
  },
  "600053": {
   "name": "*ST九鼎",
-  "price": 5.35,
-  "prev_close": 5.2,
-  "market_cap_yi": 23.19
+  "price": 5.44,
+  "prev_close": 5.44,
+  "market_cap_yi": 23.58
  },
  "600079": {
   "name": "ST人福",
-  "price": 19.62,
-  "prev_close": 19.3,
-  "market_cap_yi": 320.24
+  "price": 19.98,
+  "prev_close": 19.98,
+  "market_cap_yi": 326.12
  },
  "600080": {
   "name": "ST金花",
-  "price": 3.55,
-  "prev_close": 3.45,
-  "market_cap_yi": 13.25
+  "price": 3.75,
+  "prev_close": 3.75,
+  "market_cap_yi": 14.0
  },
  "600082": {
   "name": "ST海泰",
-  "price": 2.84,
-  "prev_close": 2.73,
-  "market_cap_yi": 18.35
+  "price": 3.03,
+  "prev_close": 3.03,
+  "market_cap_yi": 19.58
  },
  "600084": {
   "name": "*ST尼雅",
-  "price": 3.59,
-  "prev_close": 3.47,
-  "market_cap_yi": 40.34
+  "price": 3.63,
+  "prev_close": 3.63,
+  "market_cap_yi": 40.79
  },
  "600107": {
   "name": "*ST尔雅",
-  "price": 4.44,
-  "prev_close": 4.04,
-  "market_cap_yi": 15.98
+  "price": 4.35,
+  "prev_close": 4.35,
+  "market_cap_yi": 15.66
  },
  "600119": {
   "name": "*ST长投",
-  "price": 4.13,
-  "prev_close": 3.97,
-  "market_cap_yi": 15.09
+  "price": 4.25,
+  "prev_close": 4.25,
+  "market_cap_yi": 15.52
  },
  "600136": {
   "name": "ST明诚",
-  "price": 1.45,
-  "prev_close": 1.4,
-  "market_cap_yi": 29.59
+  "price": 1.58,
+  "prev_close": 1.58,
+  "market_cap_yi": 32.25
  },
  "600169": {
   "name": "ST太重",
-  "price": 2.36,
-  "prev_close": 2.33,
-  "market_cap_yi": 78.66
+  "price": 2.44,
+  "prev_close": 2.44,
+  "market_cap_yi": 81.33
  },
  "600180": {
   "name": "*ST瑞茂",
-  "price": 0.74,
-  "prev_close": 0.67,
-  "market_cap_yi": 8.04
+  "price": 0.81,
+  "prev_close": 0.81,
+  "market_cap_yi": 8.8
  },
  "600187": {
   "name": "*ST国中",
-  "price": 1.06,
-  "prev_close": 1.04,
-  "market_cap_yi": 17.11
+  "price": 1.05,
+  "prev_close": 1.05,
+  "market_cap_yi": 16.94
  },
  "600238": {
   "name": "ST椰岛",
-  "price": 4.1,
-  "prev_close": 4.08,
-  "market_cap_yi": 18.38
+  "price": 4.26,
+  "prev_close": 4.26,
+  "market_cap_yi": 19.09
  },
  "600239": {
   "name": "ST云城",
-  "price": 1.22,
-  "prev_close": 1.19,
-  "market_cap_yi": 19.59
+  "price": 1.24,
+  "prev_close": 1.24,
+  "market_cap_yi": 19.91
  },
  "600243": {
   "name": "*ST海华",
-  "price": 3.15,
-  "prev_close": 2.86,
-  "market_cap_yi": 13.82
+  "price": 3.44,
+  "prev_close": 3.44,
+  "market_cap_yi": 15.1
  },
  "600265": {
   "name": "*ST景谷",
-  "price": 16.24,
-  "prev_close": 15.53,
-  "market_cap_yi": 21.08
+  "price": 16.72,
+  "prev_close": 16.72,
+  "market_cap_yi": 21.7
  },
  "600289": {
   "name": "ST信通",
-  "price": 5.52,
-  "prev_close": 5.35,
-  "market_cap_yi": 34.83
+  "price": 5.26,
+  "prev_close": 5.26,
+  "market_cap_yi": 33.19
  },
  "600302": {
   "name": "ST标准",
-  "price": 5.13,
-  "prev_close": 4.87,
-  "market_cap_yi": 17.75
+  "price": 5.21,
+  "prev_close": 5.21,
+  "market_cap_yi": 18.03
  },
  "600337": {
   "name": "ST美克",
-  "price": 3.55,
-  "prev_close": 3.49,
-  "market_cap_yi": 51.01
+  "price": 3.73,
+  "prev_close": 3.73,
+  "market_cap_yi": 53.6
  },
  "600340": {
   "name": "*ST华幸",
-  "price": 1.12,
-  "prev_close": 1.13,
-  "market_cap_yi": 43.61
+  "price": 1.31,
+  "prev_close": 1.31,
+  "market_cap_yi": 51.0
  },
  "600363": {
   "name": "ST联光",
-  "price": 7.4,
-  "prev_close": 7.08,
-  "market_cap_yi": 33.37
+  "price": 8.09,
+  "prev_close": 8.09,
+  "market_cap_yi": 36.48
  },
  "600365": {
   "name": "ST通葡",
-  "price": 2.46,
-  "prev_close": 2.4,
-  "market_cap_yi": 11.17
+  "price": 2.76,
+  "prev_close": 2.76,
+  "market_cap_yi": 12.53
  },
  "600370": {
   "name": "*ST三房",
-  "price": 1.35,
-  "prev_close": 1.33,
-  "market_cap_yi": 54.31
+  "price": 1.53,
+  "prev_close": 1.53,
+  "market_cap_yi": 61.55
  },
  "600423": {
   "name": "*ST柳化",
-  "price": 2.48,
-  "prev_close": 2.4,
-  "market_cap_yi": 19.81
+  "price": 2.53,
+  "prev_close": 2.53,
+  "market_cap_yi": 20.21
  },
  "600439": {
   "name": "ST瑞贝卡",
-  "price": 1.5,
-  "prev_close": 1.45,
-  "market_cap_yi": 16.98
+  "price": 1.56,
+  "prev_close": 1.56,
+  "market_cap_yi": 17.66
  },
  "600476": {
   "name": "*ST湘邮",
-  "price": 10.36,
-  "prev_close": 9.96,
-  "market_cap_yi": 16.69
+  "price": 10.95,
+  "prev_close": 10.95,
+  "market_cap_yi": 17.64
  },
  "600491": {
   "name": "ST龙元",
-  "price": 1.14,
-  "prev_close": 1.09,
-  "market_cap_yi": 17.44
+  "price": 1.19,
+  "prev_close": 1.19,
+  "market_cap_yi": 18.2
  },
  "600530": {
   "name": "ST交昂",
-  "price": 6.12,
-  "prev_close": 5.98,
-  "market_cap_yi": 47.43
+  "price": 5.7,
+  "prev_close": 5.7,
+  "market_cap_yi": 44.17
  },
  "600537": {
   "name": "*ST亿晶",
-  "price": 1.46,
-  "prev_close": 1.55,
-  "market_cap_yi": 17.28
+  "price": 1.29,
+  "prev_close": 1.29,
+  "market_cap_yi": 15.27
  },
  "600543": {
   "name": "*ST莫高",
-  "price": 3.77,
-  "prev_close": 3.61,
-  "market_cap_yi": 12.11
+  "price": 3.85,
+  "prev_close": 3.85,
+  "market_cap_yi": 12.36
  },
  "600568": {
   "name": "ST中珠",
-  "price": 1.81,
-  "prev_close": 1.77,
-  "market_cap_yi": 36.07
+  "price": 1.84,
+  "prev_close": 1.84,
+  "market_cap_yi": 36.67
  },
  "600581": {
   "name": "*ST八钢",
-  "price": 1.85,
-  "prev_close": 1.76,
-  "market_cap_yi": 28.36
+  "price": 1.87,
+  "prev_close": 1.87,
+  "market_cap_yi": 28.67
  },
  "600624": {
   "name": "ST复华",
-  "price": 5.01,
-  "prev_close": 4.71,
-  "market_cap_yi": 34.04
+  "price": 5.35,
+  "prev_close": 5.35,
+  "market_cap_yi": 36.35
  },
  "600678": {
   "name": "ST金顶",
-  "price": 5.36,
-  "prev_close": 5.27,
-  "market_cap_yi": 18.71
+  "price": 5.43,
+  "prev_close": 5.43,
+  "market_cap_yi": 18.95
  },
  "600730": {
   "name": "*ST高科",
-  "price": 6.38,
-  "prev_close": 5.8,
-  "market_cap_yi": 37.43
+  "price": 6.9,
+  "prev_close": 6.9,
+  "market_cap_yi": 40.48
  },
  "600734": {
   "name": "*ST实达",
-  "price": 1.65,
-  "prev_close": 1.58,
-  "market_cap_yi": 35.94
+  "price": 1.71,
+  "prev_close": 1.71,
+  "market_cap_yi": 37.25
  },
  "600735": {
   "name": "ST新华锦",
-  "price": 4.47,
-  "prev_close": 4.27,
-  "market_cap_yi": 19.17
+  "price": 4.64,
+  "prev_close": 4.64,
+  "market_cap_yi": 19.9
  },
  "600745": {
   "name": "*ST闻泰",
-  "price": 10.32,
-  "prev_close": 9.5,
-  "market_cap_yi": 136.29
+  "price": 10.91,
+  "prev_close": 10.91,
+  "market_cap_yi": 144.08
  },
  "600753": {
   "name": "ST海钦",
-  "price": 12.26,
-  "prev_close": 11.93,
-  "market_cap_yi": 28.24
+  "price": 12.76,
+  "prev_close": 12.76,
+  "market_cap_yi": 29.39
  },
  "600759": {
   "name": "ST洲际",
-  "price": 1.68,
-  "prev_close": 1.66,
-  "market_cap_yi": 69.7
+  "price": 1.89,
+  "prev_close": 1.89,
+  "market_cap_yi": 78.42
  },
  "600818": {
   "name": "ST中路",
-  "price": 7.26,
-  "prev_close": 7.09,
-  "market_cap_yi": 23.34
+  "price": 6.97,
+  "prev_close": 6.97,
+  "market_cap_yi": 22.4
  },
  "600889": {
   "name": "*ST京化",
-  "price": 10.93,
-  "prev_close": 10.32,
-  "market_cap_yi": 64.11
+  "price": 11.58,
+  "prev_close": 11.58,
+  "market_cap_yi": 67.93
  },
  "600965": {
   "name": "*ST福成",
-  "price": 1.94,
-  "prev_close": 1.9,
-  "market_cap_yi": 15.88
+  "price": 2.01,
+  "prev_close": 2.01,
+  "market_cap_yi": 16.46
  },
  "601010": {
   "name": "ST文峰",
-  "price": 1.07,
-  "prev_close": 1.04,
-  "market_cap_yi": 19.35
+  "price": 1.09,
+  "prev_close": 1.09,
+  "market_cap_yi": 19.71
  },
  "601718": {
   "name": "ST际华",
-  "price": 1.55,
-  "prev_close": 1.5,
-  "market_cap_yi": 67.6
+  "price": 1.59,
+  "prev_close": 1.59,
+  "market_cap_yi": 69.34
  },
  "603008": {
   "name": "ST喜临门",
-  "price": 8.4,
-  "prev_close": 8.14,
-  "market_cap_yi": 30.94
+  "price": 8.69,
+  "prev_close": 8.69,
+  "market_cap_yi": 32.0
  },
  "603021": {
   "name": "*ST华鹏",
-  "price": 4.0,
-  "prev_close": 3.85,
-  "market_cap_yi": 12.8
+  "price": 4.35,
+  "prev_close": 4.35,
+  "market_cap_yi": 13.92
  },
  "603189": {
   "name": "*ST网达",
-  "price": 7.69,
-  "prev_close": 7.28,
-  "market_cap_yi": 20.73
+  "price": 8.44,
+  "prev_close": 8.44,
+  "market_cap_yi": 22.75
  },
  "603272": {
   "name": "*ST联翔",
-  "price": 10.88,
-  "prev_close": 10.17,
-  "market_cap_yi": 11.27
+  "price": 11.99,
+  "prev_close": 11.99,
+  "market_cap_yi": 12.42
  },
  "603359": {
   "name": "*ST东珠",
-  "price": 1.04,
+  "price": 1.02,
   "prev_close": 1.02,
-  "market_cap_yi": 4.64
+  "market_cap_yi": 4.55
  },
  "603377": {
   "name": "ST东时",
-  "price": 2.46,
-  "prev_close": 2.44,
-  "market_cap_yi": 17.78
+  "price": 2.52,
+  "prev_close": 2.52,
+  "market_cap_yi": 18.22
  },
  "603378": {
   "name": "*ST亚士",
-  "price": 3.05,
-  "prev_close": 2.98,
-  "market_cap_yi": 13.07
+  "price": 3.67,
+  "prev_close": 3.67,
+  "market_cap_yi": 15.73
  },
  "603398": {
-  "name": "*ST沐邦",
-  "price": 4.36,
-  "prev_close": 4.36,
-  "market_cap_yi": 18.91
+  "name": "ST沐邦",
+  "price": 5.92,
+  "prev_close": 5.92,
+  "market_cap_yi": 25.67
  },
  "603429": {
   "name": "*ST集友",
-  "price": 5.79,
-  "prev_close": 5.52,
-  "market_cap_yi": 30.37
+  "price": 5.66,
+  "prev_close": 5.66,
+  "market_cap_yi": 29.69
  },
  "603557": {
   "name": "*ST起步",
-  "price": 2.77,
-  "prev_close": 2.7,
-  "market_cap_yi": 17.27
+  "price": 2.91,
+  "prev_close": 2.91,
+  "market_cap_yi": 18.14
  },
  "603718": {
   "name": "*ST海利",
-  "price": 2.68,
-  "prev_close": 2.55,
-  "market_cap_yi": 17.39
+  "price": 2.87,
+  "prev_close": 2.87,
+  "market_cap_yi": 18.63
  },
  "603729": {
   "name": "ST龙韵",
-  "price": 10.4,
-  "prev_close": 9.77,
-  "market_cap_yi": 9.59
+  "price": 10.59,
+  "prev_close": 10.59,
+  "market_cap_yi": 9.76
  },
  "603789": {
   "name": "ST星农",
-  "price": 4.89,
-  "prev_close": 4.56,
-  "market_cap_yi": 12.97
+  "price": 5.2,
+  "prev_close": 5.2,
+  "market_cap_yi": 13.79
  },
  "603822": {
   "name": "ST嘉澳",
-  "price": 40.37,
-  "prev_close": 42.01,
-  "market_cap_yi": 31.01
+  "price": 39.97,
+  "prev_close": 39.97,
+  "market_cap_yi": 30.71
  },
  "603825": {
   "name": "ST华扬",
-  "price": 5.6,
-  "prev_close": 5.29,
-  "market_cap_yi": 14.19
+  "price": 5.9,
+  "prev_close": 5.9,
+  "market_cap_yi": 14.95
  },
  "603828": {
   "name": "*ST利达",
-  "price": 3.97,
-  "prev_close": 3.75,
-  "market_cap_yi": 23.66
+  "price": 4.04,
+  "prev_close": 4.04,
+  "market_cap_yi": 24.08
  },
  "603843": {
   "name": "*ST正平",
-  "price": 4.03,
-  "prev_close": 3.8,
-  "market_cap_yi": 28.19
+  "price": 4.42,
+  "prev_close": 4.42,
+  "market_cap_yi": 30.92
  },
  "603869": {
   "name": "ST智知",
-  "price": 7.63,
-  "prev_close": 7.1,
-  "market_cap_yi": 37.28
+  "price": 8.19,
+  "prev_close": 8.19,
+  "market_cap_yi": 40.02
  },
  "603922": {
   "name": "ST金鸿顺",
-  "price": 8.88,
-  "prev_close": 8.07,
-  "market_cap_yi": 15.91
+  "price": 9.1,
+  "prev_close": 9.1,
+  "market_cap_yi": 16.31
  },
  "603959": {
   "name": "ST百利",
-  "price": 3.59,
-  "prev_close": 3.5,
-  "market_cap_yi": 17.6
+  "price": 3.84,
+  "prev_close": 3.84,
+  "market_cap_yi": 18.83
  },
  "605199": {
   "name": "ST葫芦娃",
-  "price": 4.9,
-  "prev_close": 4.76,
-  "market_cap_yi": 19.61
+  "price": 5.02,
+  "prev_close": 5.02,
+  "market_cap_yi": 20.09
  },
  "605336": {
   "name": "*ST帅电",
-  "price": 7.85,
-  "prev_close": 7.5,
-  "market_cap_yi": 14.4
+  "price": 8.16,
+  "prev_close": 8.16,
+  "market_cap_yi": 14.97
  },
  "688022": {
   "name": "ST瀚川",
-  "price": 8.19,
-  "prev_close": 7.66,
-  "market_cap_yi": 13.96
+  "price": 8.4,
+  "prev_close": 8.4,
+  "market_cap_yi": 14.32
  },
  "688033": {
   "name": "*ST天宜",
-  "price": 3.77,
-  "prev_close": 3.41,
-  "market_cap_yi": 21.19
+  "price": 3.46,
+  "prev_close": 3.46,
+  "market_cap_yi": 19.45
  },
  "688066": {
   "name": "*ST航图",
-  "price": 3.26,
-  "prev_close": 3.49,
-  "market_cap_yi": 10.0
+  "price": 3.44,
+  "prev_close": 3.44,
+  "market_cap_yi": 10.56
  },
  "688076": {
   "name": "ST诺泰",
-  "price": 27.47,
-  "prev_close": 26.34,
-  "market_cap_yi": 87.03
+  "price": 29.38,
+  "prev_close": 29.38,
+  "market_cap_yi": 93.08
  },
  "688089": {
   "name": "ST嘉必优",
-  "price": 6.96,
-  "prev_close": 6.92,
-  "market_cap_yi": 11.58
+  "price": 7.32,
+  "prev_close": 7.32,
+  "market_cap_yi": 12.18
  },
  "688121": {
   "name": "*ST卓然",
@@ -1141,27 +1141,27 @@
  },
  "688184": {
   "name": "ST帕瓦",
-  "price": 9.73,
-  "prev_close": 9.26,
-  "market_cap_yi": 15.25
+  "price": 9.77,
+  "prev_close": 9.77,
+  "market_cap_yi": 15.31
  },
  "688189": {
   "name": "ST南新",
-  "price": 5.69,
-  "prev_close": 5.43,
-  "market_cap_yi": 15.52
+  "price": 5.85,
+  "prev_close": 5.85,
+  "market_cap_yi": 15.96
  },
  "688201": {
   "name": "ST信安",
-  "price": 6.45,
-  "prev_close": 6.04,
-  "market_cap_yi": 20.2
+  "price": 8.42,
+  "prev_close": 8.42,
+  "market_cap_yi": 26.37
  },
  "688270": {
   "name": "ST臻镭",
-  "price": 49.7,
-  "prev_close": 44.17,
-  "market_cap_yi": 148.86
+  "price": 50.88,
+  "prev_close": 50.88,
+  "market_cap_yi": 152.39
  },
  "688496": {
   "name": "*ST清越",
@@ -1171,26 +1171,26 @@
  },
  "688622": {
   "name": "*ST禾信",
-  "price": 103.7,
-  "prev_close": 98.69,
-  "market_cap_yi": 87.54
+  "price": 117.2,
+  "prev_close": 117.2,
+  "market_cap_yi": 98.93
  },
  "920023": {
   "name": "*ST田野",
-  "price": 1.06,
-  "prev_close": 1.01,
-  "market_cap_yi": 3.47
+  "price": 1.04,
+  "prev_close": 1.04,
+  "market_cap_yi": 3.4
  },
  "920090": {
   "name": "*ST同辉",
-  "price": 2.57,
-  "prev_close": 2.5,
-  "market_cap_yi": 5.12
+  "price": 2.52,
+  "prev_close": 2.52,
+  "market_cap_yi": 5.02
  },
  "920575": {
   "name": "*ST康乐",
-  "price": 4.25,
-  "prev_close": 4.2,
-  "market_cap_yi": 11.94
+  "price": 4.17,
+  "prev_close": 4.17,
+  "market_cap_yi": 11.72
  }
 }

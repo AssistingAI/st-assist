@@ -2,11 +2,29 @@
  "meta": {
   "source": "东财F10经营分析zygcfx（主营构成，年报期优先）",
   "note": "other_ratio=其他/补充收入占比(扣非主营口径折减)；low_margin_ratio=毛利率0~5%项占比(贸易冲量嫌疑，负毛利不计)",
-  "generated_at": "2026-11-27 21:06:46",
+  "generated_at": "2026-12-04 09:12:41",
   "ok": 199,
   "fail": 0
  },
  "data": {
+  "300500": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0387,
+   "low_margin_ratio": 0,
+   "top_item": "提供劳务",
+   "top_ratio": 0.7881,
+   "top_gross": 0.3836,
+   "n_items": 4
+  },
+  "300663": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0,
+   "low_margin_ratio": 0.5629,
+   "top_item": "电子渠道及中台",
+   "top_ratio": 0.5629,
+   "top_gross": 0.0133,
+   "n_items": 7
+  },
   "300670": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0015,
@@ -15,6 +33,15 @@
    "top_ratio": 0.6174,
    "top_gross": 0.1619,
    "n_items": 5
+  },
+  "000877": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0383,
+   "low_margin_ratio": 0,
+   "top_item": "水泥熟料",
+   "top_ratio": 0.6231,
+   "top_gross": 0.1637,
+   "n_items": 4
   },
   "000892": {
    "report_date": "2025-12-31",
@@ -25,15 +52,6 @@
    "top_gross": 0.3401,
    "n_items": 3
   },
-  "300500": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0387,
-   "low_margin_ratio": 0,
-   "top_item": "提供劳务",
-   "top_ratio": 0.7881,
-   "top_gross": 0.3836,
-   "n_items": 4
-  },
   "600363": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0198,
@@ -43,13 +61,13 @@
    "top_gross": 0.2789,
    "n_items": 5
   },
-  "002743": {
+  "301117": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0388,
-   "low_margin_ratio": 0.3315,
-   "top_item": "建造工程",
-   "top_ratio": 0.4818,
-   "top_gross": 0.0946,
+   "other_ratio": 0.0037,
+   "low_margin_ratio": 0,
+   "top_item": "信息化综合解决方案",
+   "top_ratio": 0.6775,
+   "top_gross": 0.2158,
    "n_items": 4
   },
   "600439": {
@@ -61,13 +79,13 @@
    "top_gross": 0.2285,
    "n_items": 6
   },
-  "301117": {
+  "002743": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0037,
-   "low_margin_ratio": 0,
-   "top_item": "信息化综合解决方案",
-   "top_ratio": 0.6775,
-   "top_gross": 0.2158,
+   "other_ratio": 0.0388,
+   "low_margin_ratio": 0.3315,
+   "top_item": "建造工程",
+   "top_ratio": 0.4818,
+   "top_gross": 0.0946,
    "n_items": 4
   },
   "688089": {
@@ -79,15 +97,6 @@
    "top_gross": 0.4674,
    "n_items": 4
   },
-  "002759": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0336,
-   "low_margin_ratio": 0.1083,
-   "top_item": "六氟磷酸锂",
-   "top_ratio": 0.7434,
-   "top_gross": 0.1812,
-   "n_items": 8
-  },
   "300087": {
    "report_date": "2025-12-31",
    "other_ratio": 0.1284,
@@ -97,6 +106,15 @@
    "top_gross": 0.3946,
    "n_items": 7
   },
+  "002759": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0336,
+   "low_margin_ratio": 0.1083,
+   "top_item": "六氟磷酸锂",
+   "top_ratio": 0.7434,
+   "top_gross": 0.1812,
+   "n_items": 8
+  },
   "688121": {
    "report_date": "2025-12-31",
    "other_ratio": 0.6387,
@@ -105,15 +123,6 @@
    "top_ratio": 0.6387,
    "top_gross": 0.1446,
    "n_items": 4
-  },
-  "688189": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0001,
-   "low_margin_ratio": 0,
-   "top_item": "抗流感病毒类药物",
-   "top_ratio": 0.6203,
-   "top_gross": 0.459,
-   "n_items": 5
   },
   "300831": {
    "report_date": "2025-12-31",
@@ -133,15 +142,6 @@
    "top_gross": 0.4612,
    "n_items": 3
   },
-  "300396": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0051,
-   "low_margin_ratio": 0,
-   "top_item": "试剂",
-   "top_ratio": 0.5568,
-   "top_gross": 0.6167,
-   "n_items": 3
-  },
   "301030": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0552,
@@ -151,14 +151,14 @@
    "top_gross": -0.5235,
    "n_items": 7
   },
-  "300352": {
+  "300396": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.1301,
+   "other_ratio": 0.0051,
    "low_margin_ratio": 0,
-   "top_item": "软件产品",
-   "top_ratio": 0.5324,
-   "top_gross": 0.8254,
-   "n_items": 4
+   "top_item": "试剂",
+   "top_ratio": 0.5568,
+   "top_gross": 0.6167,
+   "n_items": 3
   },
   "300430": {
    "report_date": "2025-12-31",
@@ -169,14 +169,23 @@
    "top_gross": 0.3256,
    "n_items": 4
   },
-  "002883": {
+  "688189": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0055,
+   "other_ratio": 0.0001,
    "low_margin_ratio": 0,
-   "top_item": "规划咨询及勘察设计",
-   "top_ratio": 0.4842,
-   "top_gross": 0.1065,
+   "top_item": "抗流感病毒类药物",
+   "top_ratio": 0.6203,
+   "top_gross": 0.459,
    "n_items": 5
+  },
+  "300352": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.1301,
+   "low_margin_ratio": 0,
+   "top_item": "软件产品",
+   "top_ratio": 0.5324,
+   "top_gross": 0.8254,
+   "n_items": 4
   },
   "688066": {
    "report_date": "2025-12-31",
@@ -187,14 +196,23 @@
    "top_gross": 0.1529,
    "n_items": 3
   },
-  "000677": {
+  "002883": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0838,
+   "other_ratio": 0.0055,
    "low_margin_ratio": 0,
-   "top_item": "帘帆布",
-   "top_ratio": 0.9162,
-   "top_gross": 0.1899,
-   "n_items": 2
+   "top_item": "规划咨询及勘察设计",
+   "top_ratio": 0.4842,
+   "top_gross": 0.1065,
+   "n_items": 5
+  },
+  "000078": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0021,
+   "low_margin_ratio": 0,
+   "top_item": "采购产品",
+   "top_ratio": 0.9765,
+   "top_gross": 0.0866,
+   "n_items": 3
   },
   "002082": {
    "report_date": "2025-12-31",
@@ -205,14 +223,14 @@
    "top_gross": 0.2514,
    "n_items": 4
   },
-  "002198": {
+  "000677": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0811,
+   "other_ratio": 0.0838,
    "low_margin_ratio": 0,
-   "top_item": "接骨七厘片/胶囊",
-   "top_ratio": 0.5228,
-   "top_gross": 0.7752,
-   "n_items": 6
+   "top_item": "帘帆布",
+   "top_ratio": 0.9162,
+   "top_gross": 0.1899,
+   "n_items": 2
   },
   "002109": {
    "report_date": "2025-12-31",
@@ -223,6 +241,15 @@
    "top_gross": -0.0473,
    "n_items": 9
   },
+  "002198": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0811,
+   "low_margin_ratio": 0,
+   "top_item": "接骨七厘片/胶囊",
+   "top_ratio": 0.5228,
+   "top_gross": 0.7752,
+   "n_items": 6
+  },
   "002514": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0298,
@@ -230,6 +257,15 @@
    "top_item": "设备配件",
    "top_ratio": 0.6785,
    "top_gross": 0.2026,
+   "n_items": 7
+  },
+  "600337": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0111,
+   "low_margin_ratio": 0.0221,
+   "top_item": "批发家具商品",
+   "top_ratio": 0.6387,
+   "top_gross": 0.2835,
    "n_items": 7
   },
   "002667": {
@@ -250,24 +286,6 @@
    "top_gross": 0.1463,
    "n_items": 3
   },
-  "000078": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0021,
-   "low_margin_ratio": 0,
-   "top_item": "采购产品",
-   "top_ratio": 0.9765,
-   "top_gross": 0.0866,
-   "n_items": 3
-  },
-  "600337": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0111,
-   "low_margin_ratio": 0.0221,
-   "top_item": "批发家具商品",
-   "top_ratio": 0.6387,
-   "top_gross": 0.2835,
-   "n_items": 7
-  },
   "600187": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0108,
@@ -276,15 +294,6 @@
    "top_ratio": 0.8104,
    "top_gross": 0.363,
    "n_items": 6
-  },
-  "600745": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.002,
-   "low_margin_ratio": 0.5623,
-   "top_item": "智能终端",
-   "top_ratio": 0.5623,
-   "top_gross": 0.0312,
-   "n_items": 3
   },
   "600340": {
    "report_date": "2025-12-31",
@@ -304,6 +313,15 @@
    "top_gross": 0.088,
    "n_items": 11
   },
+  "603378": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0823,
+   "low_margin_ratio": 0.5464,
+   "top_item": "功能型建筑涂料",
+   "top_ratio": 0.5464,
+   "top_gross": 0.0075,
+   "n_items": 6
+  },
   "603189": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0046,
@@ -313,32 +331,14 @@
    "top_gross": 0.2914,
    "n_items": 5
   },
-  "688033": {
+  "600745": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0416,
-   "low_margin_ratio": 0,
-   "top_item": "光伏热场系统部件",
-   "top_ratio": 0.3599,
-   "top_gross": -0.428,
-   "n_items": 7
-  },
-  "688022": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0082,
-   "low_margin_ratio": 0,
-   "top_item": "智能制造装备及系统",
-   "top_ratio": 0.9376,
-   "top_gross": 0.2961,
+   "other_ratio": 0.002,
+   "low_margin_ratio": 0.5623,
+   "top_item": "智能终端",
+   "top_ratio": 0.5623,
+   "top_gross": 0.0312,
    "n_items": 3
-  },
-  "603378": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0823,
-   "low_margin_ratio": 0.5464,
-   "top_item": "功能型建筑涂料",
-   "top_ratio": 0.5464,
-   "top_gross": 0.0075,
-   "n_items": 6
   },
   "603922": {
    "report_date": "2025-12-31",
@@ -349,14 +349,23 @@
    "top_gross": 0.0968,
    "n_items": 3
   },
-  "603359": {
+  "688022": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0087,
+   "other_ratio": 0.0082,
    "low_margin_ratio": 0,
-   "top_item": "市政景观",
-   "top_ratio": 0.8477,
-   "top_gross": 0.1286,
+   "top_item": "智能制造装备及系统",
+   "top_ratio": 0.9376,
+   "top_gross": 0.2961,
    "n_items": 3
+  },
+  "688033": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0416,
+   "low_margin_ratio": 0,
+   "top_item": "光伏热场系统部件",
+   "top_ratio": 0.3599,
+   "top_gross": -0.428,
+   "n_items": 7
   },
   "603718": {
    "report_date": "2025-12-31",
@@ -367,24 +376,6 @@
    "top_gross": 0.8225,
    "n_items": 2
   },
-  "601718": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.1493,
-   "low_margin_ratio": 0,
-   "top_item": "民品",
-   "top_ratio": 0.7438,
-   "top_gross": 0.0913,
-   "n_items": 5
-  },
-  "600678": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0744,
-   "low_margin_ratio": 0.0402,
-   "top_item": "石灰石",
-   "top_ratio": 0.7816,
-   "top_gross": 0.2831,
-   "n_items": 5
-  },
   "601010": {
    "report_date": "2025-12-31",
    "other_ratio": 0.1951,
@@ -394,14 +385,23 @@
    "top_gross": 0.6237,
    "n_items": 19
   },
-  "920575": {
+  "601718": {
    "report_date": "2025-12-31",
-   "other_ratio": 0,
+   "other_ratio": 0.1493,
    "low_margin_ratio": 0,
-   "top_item": "销售科研试剂",
-   "top_ratio": 0.5144,
-   "top_gross": 0.8776,
-   "n_items": 2
+   "top_item": "民品",
+   "top_ratio": 0.7438,
+   "top_gross": 0.0913,
+   "n_items": 5
+  },
+  "603359": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0087,
+   "low_margin_ratio": 0,
+   "top_item": "市政景观",
+   "top_ratio": 0.8477,
+   "top_gross": 0.1286,
+   "n_items": 3
   },
   "600053": {
    "report_date": "2025-12-31",
@@ -411,6 +411,15 @@
    "top_ratio": 0.4128,
    "top_gross": null,
    "n_items": 10
+  },
+  "600678": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0744,
+   "low_margin_ratio": 0.0402,
+   "top_item": "石灰石",
+   "top_ratio": 0.7816,
+   "top_gross": 0.2831,
+   "n_items": 5
   },
   "600180": {
    "report_date": "2025-12-31",
@@ -439,6 +448,15 @@
    "top_gross": 0.1791,
    "n_items": 3
   },
+  "600491": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.045,
+   "low_margin_ratio": 0.3449,
+   "top_item": "装饰与钢结构",
+   "top_ratio": 0.3449,
+   "top_gross": 0.0139,
+   "n_items": 6
+  },
   "002691": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0408,
@@ -447,6 +465,15 @@
    "top_ratio": 0.6189,
    "top_gross": 0.1411,
    "n_items": 5
+  },
+  "920575": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0,
+   "low_margin_ratio": 0,
+   "top_item": "销售科研试剂",
+   "top_ratio": 0.5144,
+   "top_gross": 0.8776,
+   "n_items": 2
   },
   "002547": {
    "report_date": "2025-12-31",
@@ -457,15 +484,6 @@
    "top_gross": 0.0224,
    "n_items": 4
   },
-  "002694": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0056,
-   "low_margin_ratio": 0,
-   "top_item": "PE管道",
-   "top_ratio": 0.5051,
-   "top_gross": 0.0814,
-   "n_items": 5
-  },
   "000826": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0108,
@@ -474,24 +492,6 @@
    "top_ratio": 0.5224,
    "top_gross": 0.1645,
    "n_items": 5
-  },
-  "600491": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.045,
-   "low_margin_ratio": 0.3449,
-   "top_item": "装饰与钢结构",
-   "top_ratio": 0.3449,
-   "top_gross": 0.0139,
-   "n_items": 6
-  },
-  "000632": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.3858,
-   "low_margin_ratio": 0.5494,
-   "top_item": "其他",
-   "top_ratio": 0.3858,
-   "top_gross": 0.0248,
-   "n_items": 14
   },
   "002193": {
    "report_date": "2025-12-31",
@@ -502,32 +502,23 @@
    "top_gross": 0.1675,
    "n_items": 3
   },
-  "688496": {
+  "000632": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0847,
-   "low_margin_ratio": 0.6323,
-   "top_item": "电子纸模组",
-   "top_ratio": 0.6323,
-   "top_gross": 0.015,
-   "n_items": 8
+   "other_ratio": 0.3858,
+   "low_margin_ratio": 0.5494,
+   "top_item": "其他",
+   "top_ratio": 0.3858,
+   "top_gross": 0.0248,
+   "n_items": 14
   },
-  "000639": {
+  "002694": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.1105,
+   "other_ratio": 0.0056,
    "low_margin_ratio": 0,
-   "top_item": "植物油",
-   "top_ratio": 0.471,
-   "top_gross": 0.1824,
-   "n_items": 3
-  },
-  "688622": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0958,
-   "low_margin_ratio": 0,
-   "top_item": "数据分析服务",
-   "top_ratio": 0.325,
-   "top_gross": 0.4661,
-   "n_items": 6
+   "top_item": "PE管道",
+   "top_ratio": 0.5051,
+   "top_gross": 0.0814,
+   "n_items": 5
   },
   "002726": {
    "report_date": "2025-12-31",
@@ -538,6 +529,15 @@
    "top_gross": -0.0074,
    "n_items": 4
   },
+  "688622": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0958,
+   "low_margin_ratio": 0,
+   "top_item": "数据分析服务",
+   "top_ratio": 0.325,
+   "top_gross": 0.4661,
+   "n_items": 6
+  },
   "002856": {
    "report_date": "2025-12-31",
    "other_ratio": 0,
@@ -546,15 +546,6 @@
    "top_ratio": 0.5977,
    "top_gross": 0.0167,
    "n_items": 7
-  },
-  "300068": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0,
-   "low_margin_ratio": 0,
-   "top_item": "锂离子电池产品",
-   "top_ratio": 0.5706,
-   "top_gross": 0.1076,
-   "n_items": 4
   },
   "300027": {
    "report_date": "2025-12-31",
@@ -573,6 +564,15 @@
    "top_ratio": 0.8531,
    "top_gross": 0.0549,
    "n_items": 3
+  },
+  "300068": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0,
+   "low_margin_ratio": 0,
+   "top_item": "锂离子电池产品",
+   "top_ratio": 0.5706,
+   "top_gross": 0.1076,
+   "n_items": 4
   },
   "300212": {
    "report_date": "2025-12-31",
@@ -610,31 +610,22 @@
    "top_gross": 0.0416,
    "n_items": 6
   },
-  "600818": {
+  "688496": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0045,
-   "low_margin_ratio": 0,
-   "top_item": "自行车和童车",
-   "top_ratio": 0.649,
-   "top_gross": 0.1115,
-   "n_items": 4
+   "other_ratio": 0.0847,
+   "low_margin_ratio": 0.6323,
+   "top_item": "电子纸模组",
+   "top_ratio": 0.6323,
+   "top_gross": 0.015,
+   "n_items": 8
   },
-  "600537": {
+  "000639": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0077,
-   "low_margin_ratio": 0.025,
-   "top_item": "光伏电池组件",
-   "top_ratio": 0.8631,
-   "top_gross": -0.0448,
-   "n_items": 5
-  },
-  "603272": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.1001,
+   "other_ratio": 0.1105,
    "low_margin_ratio": 0,
-   "top_item": "墙布、窗帘及相关产品",
-   "top_ratio": 0.7236,
-   "top_gross": 0.3636,
+   "top_item": "植物油",
+   "top_ratio": 0.471,
+   "top_gross": 0.1824,
    "n_items": 3
   },
   "688201": {
@@ -646,6 +637,24 @@
    "top_gross": 0.6655,
    "n_items": 2
   },
+  "600818": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0045,
+   "low_margin_ratio": 0,
+   "top_item": "自行车和童车",
+   "top_ratio": 0.649,
+   "top_gross": 0.1115,
+   "n_items": 4
+  },
+  "603272": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.1001,
+   "low_margin_ratio": 0,
+   "top_item": "墙布、窗帘及相关产品",
+   "top_ratio": 0.7236,
+   "top_gross": 0.3636,
+   "n_items": 3
+  },
   "002360": {
    "report_date": "2025-12-31",
    "other_ratio": 0.1151,
@@ -654,6 +663,15 @@
    "top_ratio": 0.6717,
    "top_gross": 0.4081,
    "n_items": 7
+  },
+  "600537": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0077,
+   "low_margin_ratio": 0.025,
+   "top_item": "光伏电池组件",
+   "top_ratio": 0.8631,
+   "top_gross": -0.0448,
+   "n_items": 5
   },
   "002431": {
    "report_date": "2025-12-31",
@@ -664,15 +682,6 @@
    "top_gross": 0.0323,
    "n_items": 4
   },
-  "000610": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0274,
-   "low_margin_ratio": 0,
-   "top_item": "旅行社业务",
-   "top_ratio": 0.6657,
-   "top_gross": 0.0528,
-   "n_items": 7
-  },
   "002634": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0406,
@@ -682,14 +691,14 @@
    "top_gross": 0.1371,
    "n_items": 2
   },
-  "000838": {
+  "000610": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0046,
+   "other_ratio": 0.0274,
    "low_margin_ratio": 0,
-   "top_item": "房地产项目收入",
-   "top_ratio": 0.6995,
-   "top_gross": 0.552,
-   "n_items": 3
+   "top_item": "旅行社业务",
+   "top_ratio": 0.6657,
+   "top_gross": 0.0528,
+   "n_items": 7
   },
   "000056": {
    "report_date": "2025-12-31",
@@ -700,50 +709,14 @@
    "top_gross": 0.2244,
    "n_items": 5
   },
-  "603008": {
+  "000838": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0194,
+   "other_ratio": 0.0046,
    "low_margin_ratio": 0,
-   "top_item": "床垫",
-   "top_ratio": 0.6191,
-   "top_gross": 0.4168,
-   "n_items": 5
-  },
-  "600730": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0124,
-   "low_margin_ratio": 0,
-   "top_item": "教育",
-   "top_ratio": 0.6919,
-   "top_gross": 0.5981,
+   "top_item": "房地产项目收入",
+   "top_ratio": 0.6995,
+   "top_gross": 0.552,
    "n_items": 3
-  },
-  "920090": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0,
-   "low_margin_ratio": 0,
-   "top_item": "产品解决方案收入",
-   "top_ratio": 0.9994,
-   "top_gross": 0.143,
-   "n_items": 2
-  },
-  "002977": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0,
-   "low_margin_ratio": 0,
-   "top_item": "固态发射机",
-   "top_ratio": 1.292,
-   "top_gross": null,
-   "n_items": 2
-  },
-  "600889": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.1559,
-   "low_margin_ratio": 0,
-   "top_item": "粘胶短纤",
-   "top_ratio": 0.5386,
-   "top_gross": -0.137,
-   "n_items": 6
   },
   "300295": {
    "report_date": "2025-12-31",
@@ -754,14 +727,50 @@
    "top_gross": 0.4503,
    "n_items": 3
   },
-  "605336": {
+  "600730": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.1208,
+   "other_ratio": 0.0124,
    "low_margin_ratio": 0,
-   "top_item": "集成灶",
-   "top_ratio": 0.6896,
-   "top_gross": 0.4508,
-   "n_items": 4
+   "top_item": "教育",
+   "top_ratio": 0.6919,
+   "top_gross": 0.5981,
+   "n_items": 3
+  },
+  "002977": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0,
+   "low_margin_ratio": 0,
+   "top_item": "固态发射机",
+   "top_ratio": 1.292,
+   "top_gross": null,
+   "n_items": 2
+  },
+  "920090": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0,
+   "low_margin_ratio": 0,
+   "top_item": "产品解决方案收入",
+   "top_ratio": 0.9994,
+   "top_gross": 0.143,
+   "n_items": 2
+  },
+  "603008": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0194,
+   "low_margin_ratio": 0,
+   "top_item": "床垫",
+   "top_ratio": 0.6191,
+   "top_gross": 0.4168,
+   "n_items": 5
+  },
+  "600889": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.1559,
+   "low_margin_ratio": 0,
+   "top_item": "粘胶短纤",
+   "top_ratio": 0.5386,
+   "top_gross": -0.137,
+   "n_items": 6
   },
   "002227": {
    "report_date": "2025-12-31",
@@ -772,6 +781,15 @@
    "top_gross": 0.2898,
    "n_items": 5
   },
+  "605336": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.1208,
+   "low_margin_ratio": 0,
+   "top_item": "集成灶",
+   "top_ratio": 0.6896,
+   "top_gross": 0.4508,
+   "n_items": 4
+  },
   "002932": {
    "report_date": "2025-12-31",
    "other_ratio": 0.1699,
@@ -780,33 +798,6 @@
    "top_ratio": 0.8301,
    "top_gross": 0.358,
    "n_items": 2
-  },
-  "300123": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0,
-   "low_margin_ratio": 0.6647,
-   "top_item": "电子元器件",
-   "top_ratio": 0.6647,
-   "top_gross": 0.0127,
-   "n_items": 4
-  },
-  "002542": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0389,
-   "low_margin_ratio": 0,
-   "top_item": "机场工程",
-   "top_ratio": 0.4001,
-   "top_gross": 0.0673,
-   "n_items": 5
-  },
-  "688270": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0004,
-   "low_margin_ratio": 0,
-   "top_item": "电源管理芯片",
-   "top_ratio": 0.4553,
-   "top_gross": 0.8675,
-   "n_items": 6
   },
   "300385": {
    "report_date": "2025-12-31",
@@ -817,14 +808,14 @@
    "top_gross": -0.264,
    "n_items": 5
   },
-  "002598": {
+  "300123": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0205,
-   "low_margin_ratio": 0,
-   "top_item": "风机",
-   "top_ratio": 0.5326,
-   "top_gross": 0.2801,
-   "n_items": 6
+   "other_ratio": 0,
+   "low_margin_ratio": 0.6647,
+   "top_item": "电子元器件",
+   "top_ratio": 0.6647,
+   "top_gross": 0.0127,
+   "n_items": 4
   },
   "600082": {
    "report_date": "2025-12-31",
@@ -835,6 +826,24 @@
    "top_gross": 0.1853,
    "n_items": 3
   },
+  "688270": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0004,
+   "low_margin_ratio": 0,
+   "top_item": "电源管理芯片",
+   "top_ratio": 0.4553,
+   "top_gross": 0.8675,
+   "n_items": 6
+  },
+  "002542": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0389,
+   "low_margin_ratio": 0,
+   "top_item": "机场工程",
+   "top_ratio": 0.4001,
+   "top_gross": 0.0673,
+   "n_items": 5
+  },
   "300081": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0024,
@@ -842,6 +851,24 @@
    "top_item": "互联网视频应用产品及服务",
    "top_ratio": 0.8798,
    "top_gross": 0.0875,
+   "n_items": 4
+  },
+  "002598": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0205,
+   "low_margin_ratio": 0,
+   "top_item": "风机",
+   "top_ratio": 0.5326,
+   "top_gross": 0.2801,
+   "n_items": 6
+  },
+  "600581": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0326,
+   "low_margin_ratio": 0.9411,
+   "top_item": "钢材产品",
+   "top_ratio": 0.9411,
+   "top_gross": 0.0243,
    "n_items": 4
   },
   "002538": {
@@ -853,14 +880,14 @@
    "top_gross": 0.0789,
    "n_items": 4
   },
-  "600581": {
+  "603429": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0326,
-   "low_margin_ratio": 0.9411,
-   "top_item": "钢材产品",
-   "top_ratio": 0.9411,
-   "top_gross": 0.0243,
-   "n_items": 4
+   "other_ratio": 0.1733,
+   "low_margin_ratio": 0,
+   "top_item": "烟标",
+   "top_ratio": 0.4355,
+   "top_gross": -0.0296,
+   "n_items": 5
   },
   "002512": {
    "report_date": "2025-12-31",
@@ -871,14 +898,14 @@
    "top_gross": 0.086,
    "n_items": 3
   },
-  "603429": {
+  "000821": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.1733,
+   "other_ratio": 0.0228,
    "low_margin_ratio": 0,
-   "top_item": "烟标",
-   "top_ratio": 0.4355,
-   "top_gross": -0.0296,
-   "n_items": 5
+   "top_item": "光伏设备",
+   "top_ratio": 0.6415,
+   "top_gross": 0.1917,
+   "n_items": 6
   },
   "002055": {
    "report_date": "2025-12-31",
@@ -889,24 +916,6 @@
    "top_gross": 0.1301,
    "n_items": 4
   },
-  "300091": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.083,
-   "low_margin_ratio": 0.1485,
-   "top_item": "鼓风机",
-   "top_ratio": 0.3483,
-   "top_gross": 0.0985,
-   "n_items": 7
-  },
-  "000821": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0228,
-   "low_margin_ratio": 0,
-   "top_item": "光伏设备",
-   "top_ratio": 0.6415,
-   "top_gross": 0.1917,
-   "n_items": 6
-  },
   "300173": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0029,
@@ -914,24 +923,6 @@
    "top_item": "锂电池装备制造",
    "top_ratio": 0.9172,
    "top_gross": 0.1227,
-   "n_items": 4
-  },
-  "600079": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.8371,
-   "low_margin_ratio": 0,
-   "top_item": "药品及其他",
-   "top_ratio": 0.8352,
-   "top_gross": 0.5411,
-   "n_items": 3
-  },
-  "603822": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0029,
-   "low_margin_ratio": 0,
-   "top_item": "生物质能源",
-   "top_ratio": 0.8517,
-   "top_gross": 0.1989,
    "n_items": 4
   },
   "300460": {
@@ -943,14 +934,14 @@
    "top_gross": 0.0787,
    "n_items": 3
   },
-  "002689": {
+  "600079": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0091,
+   "other_ratio": 0.8371,
    "low_margin_ratio": 0,
-   "top_item": "直梯",
-   "top_ratio": 0.6679,
-   "top_gross": 0.3302,
-   "n_items": 8
+   "top_item": "药品及其他",
+   "top_ratio": 0.8352,
+   "top_gross": 0.5411,
+   "n_items": 3
   },
   "600169": {
    "report_date": "2025-12-31",
@@ -961,23 +952,32 @@
    "top_gross": 0.202,
    "n_items": 3
   },
-  "000698": {
+  "300091": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0156,
+   "other_ratio": 0.083,
+   "low_margin_ratio": 0.1485,
+   "top_item": "鼓风机",
+   "top_ratio": 0.3483,
+   "top_gross": 0.0985,
+   "n_items": 7
+  },
+  "603822": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0029,
    "low_margin_ratio": 0,
-   "top_item": "聚醚",
-   "top_ratio": 0.6499,
-   "top_gross": 0.0526,
+   "top_item": "生物质能源",
+   "top_ratio": 0.8517,
+   "top_gross": 0.1989,
    "n_items": 4
   },
-  "600735": {
+  "002689": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0049,
+   "other_ratio": 0.0091,
    "low_margin_ratio": 0,
-   "top_item": "发制品",
-   "top_ratio": 0.6466,
-   "top_gross": 0.3034,
-   "n_items": 4
+   "top_item": "直梯",
+   "top_ratio": 0.6679,
+   "top_gross": 0.3302,
+   "n_items": 8
   },
   "600624": {
    "report_date": "2025-12-31",
@@ -988,15 +988,6 @@
    "top_gross": null,
    "n_items": 6
   },
-  "688076": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0014,
-   "low_margin_ratio": 0,
-   "top_item": "自主选择产品",
-   "top_ratio": 0.7039,
-   "top_gross": 0.6779,
-   "n_items": 3
-  },
   "603825": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0008,
@@ -1006,13 +997,40 @@
    "top_gross": 0.0536,
    "n_items": 7
   },
-  "300366": {
+  "600735": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0,
+   "other_ratio": 0.0049,
    "low_margin_ratio": 0,
-   "top_item": "技术开发及服务",
-   "top_ratio": 0.5186,
-   "top_gross": 0.0703,
+   "top_item": "发制品",
+   "top_ratio": 0.6466,
+   "top_gross": 0.3034,
+   "n_items": 4
+  },
+  "000903": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.137,
+   "low_margin_ratio": 0,
+   "top_item": "发动机",
+   "top_ratio": 0.8402,
+   "top_gross": -0.0686,
+   "n_items": 5
+  },
+  "688076": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0014,
+   "low_margin_ratio": 0,
+   "top_item": "自主选择产品",
+   "top_ratio": 0.7039,
+   "top_gross": 0.6779,
+   "n_items": 3
+  },
+  "300462": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0054,
+   "low_margin_ratio": 0,
+   "top_item": "AFC设备类",
+   "top_ratio": 0.3554,
+   "top_gross": 0.4377,
    "n_items": 5
   },
   "002581": {
@@ -1024,24 +1042,6 @@
    "top_gross": 0.7931,
    "n_items": 5
   },
-  "000903": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.137,
-   "low_margin_ratio": 0,
-   "top_item": "发动机",
-   "top_ratio": 0.8402,
-   "top_gross": -0.0686,
-   "n_items": 5
-  },
-  "300462": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0054,
-   "low_margin_ratio": 0,
-   "top_item": "AFC设备类",
-   "top_ratio": 0.3554,
-   "top_gross": 0.4377,
-   "n_items": 5
-  },
   "300472": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0842,
@@ -1049,6 +1049,15 @@
    "top_item": "智能输送配料装备",
    "top_ratio": 0.5047,
    "top_gross": 0.234,
+   "n_items": 6
+  },
+  "300326": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.1216,
+   "low_margin_ratio": 0,
+   "top_item": "椎体成形微创产品",
+   "top_ratio": 0.3269,
+   "top_gross": 0.61,
    "n_items": 6
   },
   "603789": {
@@ -1060,15 +1069,6 @@
    "top_gross": -0.1558,
    "n_items": 5
   },
-  "300326": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.1216,
-   "low_margin_ratio": 0,
-   "top_item": "椎体成形微创产品",
-   "top_ratio": 0.3269,
-   "top_gross": 0.61,
-   "n_items": 6
-  },
   "688184": {
    "report_date": "2025-12-31",
    "other_ratio": 0,
@@ -1076,6 +1076,24 @@
    "top_item": "单晶型NCM产品",
    "top_ratio": 0.776,
    "top_gross": -0.0538,
+   "n_items": 4
+  },
+  "603843": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0079,
+   "low_margin_ratio": 0.0504,
+   "top_item": "建筑业",
+   "top_ratio": 0.9379,
+   "top_gross": 0.0843,
+   "n_items": 4
+  },
+  "600107": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0296,
+   "low_margin_ratio": 0.198,
+   "top_item": "品牌男装",
+   "top_ratio": 0.5493,
+   "top_gross": 0.4293,
    "n_items": 4
   },
   "603398": {
@@ -1087,23 +1105,14 @@
    "top_gross": -0.3482,
    "n_items": 6
   },
-  "600107": {
+  "605199": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0296,
-   "low_margin_ratio": 0.198,
-   "top_item": "品牌男装",
-   "top_ratio": 0.5493,
-   "top_gross": 0.4293,
-   "n_items": 4
-  },
-  "603843": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0079,
-   "low_margin_ratio": 0.0504,
-   "top_item": "建筑业",
-   "top_ratio": 0.9379,
-   "top_gross": 0.0843,
-   "n_items": 4
+   "other_ratio": 0.0674,
+   "low_margin_ratio": 0,
+   "top_item": "呼吸系统药物",
+   "top_ratio": 0.6249,
+   "top_gross": 0.2757,
+   "n_items": 5
   },
   "002620": {
    "report_date": "2025-12-31",
@@ -1123,24 +1132,6 @@
    "top_gross": 0.1621,
    "n_items": 3
   },
-  "002305": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0387,
-   "low_margin_ratio": 0,
-   "top_item": "物业销售",
-   "top_ratio": 0.5753,
-   "top_gross": -0.0915,
-   "n_items": 3
-  },
-  "605199": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0674,
-   "low_margin_ratio": 0,
-   "top_item": "呼吸系统药物",
-   "top_ratio": 0.6249,
-   "top_gross": 0.2757,
-   "n_items": 5
-  },
   "002630": {
    "report_date": "2025-12-31",
    "other_ratio": 0.1519,
@@ -1148,6 +1139,15 @@
    "top_item": "总承包项目",
    "top_ratio": 0.6505,
    "top_gross": 0.1736,
+   "n_items": 4
+  },
+  "300198": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0,
+   "low_margin_ratio": 0,
+   "top_item": "新能源产品或服务",
+   "top_ratio": 0.5233,
+   "top_gross": 0.3046,
    "n_items": 4
   },
   "300477": {
@@ -1158,6 +1158,15 @@
    "top_ratio": 0.5064,
    "top_gross": -0.1067,
    "n_items": 4
+  },
+  "002305": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0387,
+   "low_margin_ratio": 0,
+   "top_item": "物业销售",
+   "top_ratio": 0.5753,
+   "top_gross": -0.0915,
+   "n_items": 3
   },
   "300716": {
    "report_date": "2025-12-31",
@@ -1177,14 +1186,14 @@
    "top_gross": 0.2381,
    "n_items": 2
   },
-  "300198": {
+  "002789": {
    "report_date": "2025-12-31",
-   "other_ratio": 0,
+   "other_ratio": 0.0229,
    "low_margin_ratio": 0,
-   "top_item": "新能源产品或服务",
-   "top_ratio": 0.5233,
-   "top_gross": 0.3046,
-   "n_items": 4
+   "top_item": "建筑工程",
+   "top_ratio": 0.7231,
+   "top_gross": 0.0916,
+   "n_items": 6
   },
   "600753": {
    "report_date": "2025-12-31",
@@ -1195,15 +1204,6 @@
    "top_gross": 0.0571,
    "n_items": 4
   },
-  "603021": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0105,
-   "low_margin_ratio": 0,
-   "top_item": "瓶罐",
-   "top_ratio": 0.847,
-   "top_gross": 0.1341,
-   "n_items": 3
-  },
   "300147": {
    "report_date": "2025-12-31",
    "other_ratio": 0.2442,
@@ -1213,14 +1213,23 @@
    "top_gross": 0.3061,
    "n_items": 4
   },
-  "002789": {
+  "300419": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0229,
+   "other_ratio": 0.0095,
    "low_margin_ratio": 0,
-   "top_item": "建筑工程",
-   "top_ratio": 0.7231,
-   "top_gross": 0.0916,
-   "n_items": 6
+   "top_item": "IT系统解决方案",
+   "top_ratio": 0.7342,
+   "top_gross": 0.3396,
+   "n_items": 3
+  },
+  "603021": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0105,
+   "low_margin_ratio": 0,
+   "top_item": "瓶罐",
+   "top_ratio": 0.847,
+   "top_gross": 0.1341,
+   "n_items": 3
   },
   "000793": {
    "report_date": "2025-12-31",
@@ -1240,23 +1249,14 @@
    "top_gross": -0.5385,
    "n_items": 14
   },
-  "300020": {
+  "002217": {
    "report_date": "2025-12-31",
-   "other_ratio": 0,
+   "other_ratio": 0.0138,
    "low_margin_ratio": 0,
-   "top_item": "智慧交通",
-   "top_ratio": 0.3529,
-   "top_gross": -0.244,
-   "n_items": 5
-  },
-  "300419": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0095,
-   "low_margin_ratio": 0,
-   "top_item": "IT系统解决方案",
-   "top_ratio": 0.7342,
-   "top_gross": 0.3396,
-   "n_items": 3
+   "top_item": "电子纸显示类产品",
+   "top_ratio": 0.8492,
+   "top_gross": 0.1979,
+   "n_items": 4
   },
   "002528": {
    "report_date": "2025-12-31",
@@ -1267,14 +1267,14 @@
    "top_gross": 0.2914,
    "n_items": 2
   },
-  "603377": {
+  "300020": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0275,
+   "other_ratio": 0,
    "low_margin_ratio": 0,
-   "top_item": "机动车驾驶培训收入",
-   "top_ratio": 0.8853,
-   "top_gross": 0.3232,
-   "n_items": 8
+   "top_item": "智慧交通",
+   "top_ratio": 0.3529,
+   "top_gross": -0.244,
+   "n_items": 5
   },
   "002424": {
    "report_date": "2025-12-31",
@@ -1285,14 +1285,14 @@
    "top_gross": 0.5189,
    "n_items": 5
   },
-  "002217": {
+  "603377": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0138,
+   "other_ratio": 0.0275,
    "low_margin_ratio": 0,
-   "top_item": "电子纸显示类产品",
-   "top_ratio": 0.8492,
-   "top_gross": 0.1979,
-   "n_items": 4
+   "top_item": "机动车驾驶培训收入",
+   "top_ratio": 0.8853,
+   "top_gross": 0.3232,
+   "n_items": 8
   },
   "603959": {
    "report_date": "2025-12-31",
@@ -1303,15 +1303,6 @@
    "top_gross": 0.0808,
    "n_items": 5
   },
-  "603828": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0106,
-   "low_margin_ratio": 0.8752,
-   "top_item": "建筑幕墙工程",
-   "top_ratio": 0.6731,
-   "top_gross": 0.0086,
-   "n_items": 7
-  },
   "603869": {
    "report_date": "2025-12-31",
    "other_ratio": 0.007,
@@ -1321,14 +1312,14 @@
    "top_gross": 0.3795,
    "n_items": 3
   },
-  "300205": {
+  "603828": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0838,
-   "low_margin_ratio": 0,
-   "top_item": "智能卡",
-   "top_ratio": 0.5525,
-   "top_gross": 0.0918,
-   "n_items": 4
+   "other_ratio": 0.0106,
+   "low_margin_ratio": 0.8752,
+   "top_item": "建筑幕墙工程",
+   "top_ratio": 0.6731,
+   "top_gross": 0.0086,
+   "n_items": 7
   },
   "002822": {
    "report_date": "2025-12-31",
@@ -1348,15 +1339,6 @@
    "top_gross": 0.4391,
    "n_items": 3
   },
-  "600543": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0792,
-   "low_margin_ratio": 0,
-   "top_item": "膜袋",
-   "top_ratio": 0.4351,
-   "top_gross": -0.0192,
-   "n_items": 5
-  },
   "000909": {
    "report_date": "2025-12-31",
    "other_ratio": 0.019,
@@ -1366,14 +1348,32 @@
    "top_gross": 0.6102,
    "n_items": 5
   },
-  "300167": {
+  "300205": {
    "report_date": "2025-12-31",
-   "other_ratio": 0,
+   "other_ratio": 0.0838,
    "low_margin_ratio": 0,
-   "top_item": "综合信息化建设",
-   "top_ratio": 1,
-   "top_gross": 0.1603,
-   "n_items": 1
+   "top_item": "智能卡",
+   "top_ratio": 0.5525,
+   "top_gross": 0.0918,
+   "n_items": 4
+  },
+  "600543": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0792,
+   "low_margin_ratio": 0,
+   "top_item": "膜袋",
+   "top_ratio": 0.4351,
+   "top_gross": -0.0192,
+   "n_items": 5
+  },
+  "300555": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0052,
+   "low_margin_ratio": 0.1027,
+   "top_item": "智慧物联应用",
+   "top_ratio": 0.4716,
+   "top_gross": 0.3175,
+   "n_items": 4
   },
   "002816": {
    "report_date": "2025-12-31",
@@ -1384,14 +1384,14 @@
    "top_gross": 0.0347,
    "n_items": 6
   },
-  "300555": {
+  "300167": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0052,
-   "low_margin_ratio": 0.1027,
-   "top_item": "智慧物联应用",
-   "top_ratio": 0.4716,
-   "top_gross": 0.3175,
-   "n_items": 4
+   "other_ratio": 0,
+   "low_margin_ratio": 0,
+   "top_item": "综合信息化建设",
+   "top_ratio": 1,
+   "top_gross": 0.1603,
+   "n_items": 1
   },
   "300010": {
    "report_date": "2025-12-31",
@@ -1411,15 +1411,6 @@
    "top_gross": 0.2618,
    "n_items": 3
   },
-  "002024": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.1209,
-   "low_margin_ratio": 0,
-   "top_item": "家用电器及消费电子",
-   "top_ratio": 0.8171,
-   "top_gross": 0.1244,
-   "n_items": 4
-  },
   "600136": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0096,
@@ -1429,14 +1420,14 @@
    "top_gross": 0.2787,
    "n_items": 7
   },
-  "002485": {
+  "300338": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0411,
-   "low_margin_ratio": 0.9404,
-   "top_item": "供应链业务",
-   "top_ratio": 0.9404,
-   "top_gross": 0.0096,
-   "n_items": 4
+   "other_ratio": 0,
+   "low_margin_ratio": 0,
+   "top_item": "教育培训产品",
+   "top_ratio": 0.7204,
+   "top_gross": 0.6137,
+   "n_items": 5
   },
   "002211": {
    "report_date": "2025-12-31",
@@ -1447,22 +1438,22 @@
    "top_gross": 0.0871,
    "n_items": 4
   },
-  "000609": {
+  "002024": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0009,
+   "other_ratio": 0.1209,
    "low_margin_ratio": 0,
-   "top_item": "房地产业务",
-   "top_ratio": 0.9991,
-   "top_gross": -0.0097,
-   "n_items": 2
+   "top_item": "家用电器及消费电子",
+   "top_ratio": 0.8171,
+   "top_gross": 0.1244,
+   "n_items": 4
   },
-  "603729": {
+  "002485": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0004,
-   "low_margin_ratio": 0,
-   "top_item": "数字化营销全案服务",
-   "top_ratio": 0.9944,
-   "top_gross": 0.1028,
+   "other_ratio": 0.0411,
+   "low_margin_ratio": 0.9404,
+   "top_item": "供应链业务",
+   "top_ratio": 0.9404,
+   "top_gross": 0.0096,
    "n_items": 4
   },
   "600759": {
@@ -1474,14 +1465,14 @@
    "top_gross": 0.5476,
    "n_items": 2
   },
-  "300338": {
+  "603729": {
    "report_date": "2025-12-31",
-   "other_ratio": 0,
+   "other_ratio": 0.0004,
    "low_margin_ratio": 0,
-   "top_item": "教育培训产品",
-   "top_ratio": 0.7204,
-   "top_gross": 0.6137,
-   "n_items": 5
+   "top_item": "数字化营销全案服务",
+   "top_ratio": 0.9944,
+   "top_gross": 0.1028,
+   "n_items": 4
   },
   "300044": {
    "report_date": "2025-12-31",
@@ -1492,15 +1483,6 @@
    "top_gross": 0.6398,
    "n_items": 3
   },
-  "002168": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0134,
-   "low_margin_ratio": 0,
-   "top_item": "医药产品类",
-   "top_ratio": 0.5902,
-   "top_gross": 0.807,
-   "n_items": 6
-  },
   "600239": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0474,
@@ -1509,6 +1491,24 @@
    "top_ratio": 0.4046,
    "top_gross": 0.3812,
    "n_items": 6
+  },
+  "603557": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0075,
+   "low_margin_ratio": 0,
+   "top_item": "鞋类",
+   "top_ratio": 0.4725,
+   "top_gross": 0.4933,
+   "n_items": 5
+  },
+  "000609": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0009,
+   "low_margin_ratio": 0,
+   "top_item": "房地产业务",
+   "top_ratio": 0.9991,
+   "top_gross": -0.0097,
+   "n_items": 2
   },
   "600365": {
    "report_date": "2025-12-31",
@@ -1519,6 +1519,15 @@
    "top_gross": 0.0813,
    "n_items": 4
   },
+  "002168": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0134,
+   "low_margin_ratio": 0,
+   "top_item": "医药产品类",
+   "top_ratio": 0.5902,
+   "top_gross": 0.807,
+   "n_items": 6
+  },
   "600734": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0012,
@@ -1527,24 +1536,6 @@
    "top_ratio": 0.9579,
    "top_gross": 0.2378,
    "n_items": 3
-  },
-  "002592": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0453,
-   "low_margin_ratio": 0,
-   "top_item": "热交换器",
-   "top_ratio": 0.6999,
-   "top_gross": 0.2071,
-   "n_items": 3
-  },
-  "002719": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.1792,
-   "low_margin_ratio": 0,
-   "top_item": "烘焙食品",
-   "top_ratio": 0.4795,
-   "top_gross": 0.3035,
-   "n_items": 4
   },
   "002650": {
    "report_date": "2025-12-31",
@@ -1555,14 +1546,23 @@
    "top_gross": 0.3271,
    "n_items": 6
   },
-  "002569": {
+  "002719": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0638,
+   "other_ratio": 0.1792,
    "low_margin_ratio": 0,
-   "top_item": "外套",
-   "top_ratio": 0.2508,
-   "top_gross": 0.3419,
-   "n_items": 7
+   "top_item": "烘焙食品",
+   "top_ratio": 0.4795,
+   "top_gross": 0.3035,
+   "n_items": 4
+  },
+  "002592": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0453,
+   "low_margin_ratio": 0,
+   "top_item": "热交换器",
+   "top_ratio": 0.6999,
+   "top_gross": 0.2071,
+   "n_items": 3
   },
   "002306": {
    "report_date": "2025-12-31",
@@ -1573,6 +1573,15 @@
    "top_gross": 0.0595,
    "n_items": 3
   },
+  "002569": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0638,
+   "low_margin_ratio": 0,
+   "top_item": "外套",
+   "top_ratio": 0.2508,
+   "top_gross": 0.3419,
+   "n_items": 7
+  },
   "002207": {
    "report_date": "2025-12-31",
    "other_ratio": 0.001,
@@ -1582,14 +1591,14 @@
    "top_gross": -0.0089,
    "n_items": 4
   },
-  "002323": {
+  "002102": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0011,
-   "low_margin_ratio": 0,
-   "top_item": "光伏业务",
-   "top_ratio": 0.5503,
-   "top_gross": 0.0676,
-   "n_items": 6
+   "other_ratio": 0.0032,
+   "low_margin_ratio": 0.0008,
+   "top_item": "大宗贸易",
+   "top_ratio": 0.8787,
+   "top_gross": -0.0004,
+   "n_items": 4
   },
   "002501": {
    "report_date": "2025-12-31",
@@ -1600,6 +1609,15 @@
    "top_gross": -0.1365,
    "n_items": 3
   },
+  "002323": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0011,
+   "low_margin_ratio": 0,
+   "top_item": "光伏业务",
+   "top_ratio": 0.5503,
+   "top_gross": 0.0676,
+   "n_items": 6
+  },
   "002175": {
    "report_date": "2025-12-31",
    "other_ratio": 0.0097,
@@ -1608,15 +1626,6 @@
    "top_ratio": 0.807,
    "top_gross": 0.275,
    "n_items": 5
-  },
-  "002102": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0032,
-   "low_margin_ratio": 0.0008,
-   "top_item": "大宗贸易",
-   "top_ratio": 0.8787,
-   "top_gross": -0.0004,
-   "n_items": 4
   },
   "000911": {
    "report_date": "2025-12-31",
@@ -1645,15 +1654,6 @@
    "top_gross": 0.1073,
    "n_items": 5
   },
-  "603557": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0075,
-   "low_margin_ratio": 0,
-   "top_item": "鞋类",
-   "top_ratio": 0.4725,
-   "top_gross": 0.4933,
-   "n_items": 5
-  },
   "000752": {
    "report_date": "2025-12-31",
    "other_ratio": 0,
@@ -1662,6 +1662,15 @@
    "top_ratio": 0.5018,
    "top_gross": 0.383,
    "n_items": 8
+  },
+  "600289": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0158,
+   "low_margin_ratio": 0.529,
+   "top_item": "硬件定制业务",
+   "top_ratio": 0.529,
+   "top_gross": 0.015,
+   "n_items": 5
   },
   "000669": {
    "report_date": "2025-12-31",
@@ -1679,33 +1688,6 @@
    "top_item": "工程项目",
    "top_ratio": 0.8892,
    "top_gross": 0.092,
-   "n_items": 5
-  },
-  "600423": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0837,
-   "low_margin_ratio": 0,
-   "top_item": "27.5%双氧水",
-   "top_ratio": 0.9163,
-   "top_gross": 0.0644,
-   "n_items": 3
-  },
-  "600568": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0021,
-   "low_margin_ratio": 0,
-   "top_item": "医院",
-   "top_ratio": 0.5914,
-   "top_gross": 0.1687,
-   "n_items": 7
-  },
-  "600289": {
-   "report_date": "2025-12-31",
-   "other_ratio": 0.0158,
-   "low_margin_ratio": 0.529,
-   "top_item": "硬件定制业务",
-   "top_ratio": 0.529,
-   "top_gross": 0.015,
    "n_items": 5
   },
   "600530": {
@@ -1726,14 +1708,23 @@
    "top_gross": 0.1617,
    "n_items": 4
   },
-  "600080": {
+  "600423": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0019,
+   "other_ratio": 0.0837,
    "low_margin_ratio": 0,
-   "top_item": "药品销售",
-   "top_ratio": 0.9981,
-   "top_gross": 0.7719,
-   "n_items": 2
+   "top_item": "27.5%双氧水",
+   "top_ratio": 0.9163,
+   "top_gross": 0.0644,
+   "n_items": 3
+  },
+  "600568": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0021,
+   "low_margin_ratio": 0,
+   "top_item": "医院",
+   "top_ratio": 0.5914,
+   "top_gross": 0.1687,
+   "n_items": 7
   },
   "600238": {
    "report_date": "2025-12-31",
@@ -1771,14 +1762,14 @@
    "top_gross": -0.1619,
    "n_items": 3
   },
-  "200488": {
+  "600080": {
    "report_date": "2025-12-31",
-   "other_ratio": 0.0566,
-   "low_margin_ratio": 0.5473,
-   "top_item": "机制纸",
-   "top_ratio": 0.6804,
-   "top_gross": -0.5385,
-   "n_items": 14
+   "other_ratio": 0.0019,
+   "low_margin_ratio": 0,
+   "top_item": "药品销售",
+   "top_ratio": 0.9981,
+   "top_gross": 0.7719,
+   "n_items": 2
   },
   "200056": {
    "report_date": "2025-12-31",
@@ -1794,6 +1785,15 @@
    "other_ratio": null,
    "low_margin_ratio": null,
    "note": "F10无主营构成"
+  },
+  "200488": {
+   "report_date": "2025-12-31",
+   "other_ratio": 0.0566,
+   "low_margin_ratio": 0.5473,
+   "top_item": "机制纸",
+   "top_ratio": 0.6804,
+   "top_gross": -0.5385,
+   "n_items": 14
   }
  }
 }

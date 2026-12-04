@@ -2,14 +2,44 @@
  "meta": {
   "source": "东财datacenter RPT_CSDC_LIST（中登每周质押比例）",
   "note": "无近期周报记录=质押已清零；90天内记录取最新PLEDGE_RATIO",
-  "generated_at": "2026-11-27 21:06:21",
+  "generated_at": "2026-12-04 09:12:13",
   "ok": 199,
   "fail": 0
  },
  "data": {
+  "300670": {
+   "pledge_ratio": 6.09,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "000892": {
    "pledge_ratio": 30.64,
-   "trade_date": "2026-11-20",
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "300663": {
+   "pledge_ratio": 5.83,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "300500": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2023-06-09",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "000877": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2025-11-28",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "301117": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2023-03-10",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "600439": {
+   "pledge_ratio": 14.22,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "002743": {
@@ -22,24 +52,9 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300500": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2023-06-09",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
-  "300670": {
-   "pledge_ratio": 6.09,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
   "002759": {
    "pledge_ratio": 1.8,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "688121": {
-   "pledge_ratio": 0.26,
-   "trade_date": "2026-09-11",
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "688089": {
@@ -47,24 +62,14 @@
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
   },
-  "301117": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2023-03-10",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
-  "600439": {
-   "pledge_ratio": 14.22,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "688189": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2023-01-06",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
   "300087": {
    "pledge_ratio": 4.81,
    "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "688121": {
+   "pledge_ratio": 0.26,
+   "trade_date": "2026-09-11",
    "source": "中登周报(最新)"
   },
   "300290": {
@@ -72,38 +77,48 @@
    "trade_date": "2026-01-30",
    "source": "中登周报(记录停更,质押已清零)"
   },
+  "300831": {
+   "pledge_ratio": 0.0,
+   "trade_date": "",
+   "source": "中登周报(无记录=无质押)"
+  },
+  "688189": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2023-01-06",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
   "301030": {
    "pledge_ratio": 19.66,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300831": {
-   "pledge_ratio": 0.0,
-   "trade_date": "",
-   "source": "中登周报(无记录=无质押)"
+  "300430": {
+   "pledge_ratio": 7.01,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "300352": {
+   "pledge_ratio": 10.64,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
   },
   "300396": {
    "pledge_ratio": 0.0,
    "trade_date": "2025-10-17",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "002883": {
-   "pledge_ratio": 7.92,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
   "688066": {
    "pledge_ratio": 5.19,
-   "trade_date": "2026-11-20",
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300430": {
-   "pledge_ratio": 7.01,
-   "trade_date": "2026-11-20",
+  "002883": {
+   "pledge_ratio": 7.92,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300352": {
-   "pledge_ratio": 10.64,
+  "000078": {
+   "pledge_ratio": 46.15,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -127,13 +142,13 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "002514": {
-   "pledge_ratio": 11.86,
+  "002667": {
+   "pledge_ratio": 2.84,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "000078": {
-   "pledge_ratio": 46.15,
+  "002514": {
+   "pledge_ratio": 11.86,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -142,11 +157,6 @@
    "trade_date": "2019-01-18",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "002667": {
-   "pledge_ratio": 2.84,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
   "600340": {
    "pledge_ratio": 12.47,
    "trade_date": "2026-11-27",
@@ -154,31 +164,6 @@
   },
   "600745": {
    "pledge_ratio": 4.78,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "600965": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2024-12-13",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
-  "600187": {
-   "pledge_ratio": 12.87,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "603189": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2020-08-14",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
-  "688033": {
-   "pledge_ratio": 0.0,
-   "trade_date": "",
-   "source": "中登周报(无记录=无质押)"
-  },
-  "603378": {
-   "pledge_ratio": 35.66,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -187,33 +172,63 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "600187": {
+   "pledge_ratio": 12.87,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "600965": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2024-12-13",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "603189": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2020-08-14",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "603378": {
+   "pledge_ratio": 35.66,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "688033": {
+   "pledge_ratio": 0.0,
+   "trade_date": "",
+   "source": "中登周报(无记录=无质押)"
+  },
+  "603922": {
+   "pledge_ratio": 27.48,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "688022": {
+   "pledge_ratio": 7.71,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "603718": {
    "pledge_ratio": 0.0,
    "trade_date": "2022-07-08",
    "source": "中登周报(记录停更,质押已清零)"
+  },
+  "600678": {
+   "pledge_ratio": 20.5,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
   },
   "603359": {
    "pledge_ratio": 21.78,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "688022": {
-   "pledge_ratio": 7.71,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "603922": {
-   "pledge_ratio": 27.48,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
+  "920575": {
+   "pledge_ratio": 0.0,
+   "trade_date": "",
+   "source": "中登周报(无记录=无质押)"
   },
   "601010": {
    "pledge_ratio": 22.13,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "600678": {
-   "pledge_ratio": 20.5,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -222,7 +237,7 @@
    "trade_date": "2020-11-06",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "920575": {
+  "920023": {
    "pledge_ratio": 0.0,
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
@@ -232,24 +247,9 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "920023": {
-   "pledge_ratio": 0.0,
-   "trade_date": "",
-   "source": "中登周报(无记录=无质押)"
-  },
   "600180": {
    "pledge_ratio": 50.69,
    "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "002691": {
-   "pledge_ratio": 28.78,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "002694": {
-   "pledge_ratio": 12.54,
-   "trade_date": "2026-11-20",
    "source": "中登周报(最新)"
   },
   "600370": {
@@ -262,13 +262,23 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "002691": {
+   "pledge_ratio": 28.78,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "002694": {
+   "pledge_ratio": 12.54,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "002547": {
    "pledge_ratio": 28.28,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "000632": {
-   "pledge_ratio": 0.0,
+  "000826": {
+   "pledge_ratio": 3.73,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -277,19 +287,9 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "000639": {
-   "pledge_ratio": 20.21,
+  "000632": {
+   "pledge_ratio": 0.0,
    "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "688496": {
-   "pledge_ratio": 2.0,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "000826": {
-   "pledge_ratio": 3.73,
-   "trade_date": "2026-11-20",
    "source": "中登周报(最新)"
   },
   "688622": {
@@ -297,15 +297,20 @@
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
   },
+  "688496": {
+   "pledge_ratio": 2.0,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "000639": {
+   "pledge_ratio": 20.21,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "002856": {
    "pledge_ratio": 0.0,
    "trade_date": "2023-12-22",
    "source": "中登周报(记录停更,质押已清零)"
-  },
-  "002726": {
-   "pledge_ratio": 19.38,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
   },
   "300027": {
    "pledge_ratio": 5.41,
@@ -322,28 +327,13 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300594": {
-   "pledge_ratio": 8.96,
-   "trade_date": "2026-11-20",
+  "002726": {
+   "pledge_ratio": 19.38,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "300212": {
    "pledge_ratio": 2.98,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "600476": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2019-08-23",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
-  "603272": {
-   "pledge_ratio": 0.0,
-   "trade_date": "",
-   "source": "中登周报(无记录=无质押)"
-  },
-  "600818": {
-   "pledge_ratio": 6.89,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -352,23 +342,43 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "600537": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2026-02-27",
-   "source": "中登周报(记录停更,质押已清零)"
+  "600818": {
+   "pledge_ratio": 6.89,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
   },
-  "688201": {
+  "300594": {
+   "pledge_ratio": 8.96,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "603272": {
    "pledge_ratio": 0.0,
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
+  },
+  "600476": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2019-08-23",
+   "source": "中登周报(记录停更,质押已清零)"
   },
   "002360": {
    "pledge_ratio": 17.72,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "600537": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2026-02-27",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
   "002431": {
    "pledge_ratio": 1.24,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "002634": {
+   "pledge_ratio": 7.4,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -377,18 +387,18 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "002634": {
-   "pledge_ratio": 7.4,
-   "trade_date": "2026-11-20",
+  "688201": {
+   "pledge_ratio": 0.0,
+   "trade_date": "",
+   "source": "中登周报(无记录=无质押)"
+  },
+  "000056": {
+   "pledge_ratio": 21.41,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "000838": {
    "pledge_ratio": 36.24,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "000056": {
-   "pledge_ratio": 21.41,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -397,30 +407,25 @@
    "trade_date": "2019-11-15",
    "source": "中登周报(记录停更,质押已清零)"
   },
+  "603008": {
+   "pledge_ratio": 25.07,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "920090": {
    "pledge_ratio": 0.0,
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
-  },
-  "603008": {
-   "pledge_ratio": 25.07,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "300295": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2020-12-04",
-   "source": "中登周报(记录停更,质押已清零)"
   },
   "002977": {
    "pledge_ratio": 0.0,
    "trade_date": "2025-10-10",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "605336": {
+  "300295": {
    "pledge_ratio": 0.0,
-   "trade_date": "",
-   "source": "中登周报(无记录=无质押)"
+   "trade_date": "2020-12-04",
+   "source": "中登周报(记录停更,质押已清零)"
   },
   "600889": {
    "pledge_ratio": 2.23,
@@ -437,13 +442,13 @@
    "trade_date": "2022-11-04",
    "source": "中登周报(记录停更,质押已清零)"
   },
+  "605336": {
+   "pledge_ratio": 0.0,
+   "trade_date": "",
+   "source": "中登周报(无记录=无质押)"
+  },
   "300123": {
    "pledge_ratio": 14.66,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "002542": {
-   "pledge_ratio": 1.29,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -451,6 +456,11 @@
    "pledge_ratio": 0.0,
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
+  },
+  "002542": {
+   "pledge_ratio": 1.29,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
   },
   "300385": {
    "pledge_ratio": 0.0,
@@ -467,14 +477,14 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "600581": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2020-11-13",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
   "002598": {
    "pledge_ratio": 0.0,
    "trade_date": "2026-04-30",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "600581": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2020-11-13",
    "source": "中登周报(记录停更,质押已清零)"
   },
   "002538": {
@@ -492,23 +502,18 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "000821": {
+   "pledge_ratio": 4.01,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "002055": {
    "pledge_ratio": 3.92,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "000821": {
-   "pledge_ratio": 4.01,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
   "300091": {
    "pledge_ratio": 19.33,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "300173": {
-   "pledge_ratio": 1.2,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -517,14 +522,34 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "002689": {
-   "pledge_ratio": 17.76,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
   "603822": {
    "pledge_ratio": 23.09,
-   "trade_date": "2026-11-20",
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "300460": {
+   "pledge_ratio": 11.93,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "002689": {
+   "pledge_ratio": 17.76,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "300173": {
+   "pledge_ratio": 1.2,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "603825": {
+   "pledge_ratio": 15.59,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "600735": {
+   "pledge_ratio": 43.13,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "600169": {
@@ -532,53 +557,23 @@
    "trade_date": "2019-08-16",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "300460": {
-   "pledge_ratio": 11.93,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "600735": {
-   "pledge_ratio": 43.13,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
   "600624": {
    "pledge_ratio": 9.04,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "000698": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2020-07-10",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
-  "300366": {
-   "pledge_ratio": 12.51,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
   "688076": {
    "pledge_ratio": 0.13,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "603825": {
-   "pledge_ratio": 15.59,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "002581": {
-   "pledge_ratio": 10.64,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "000903": {
    "pledge_ratio": 4.91,
-   "trade_date": "2026-11-20",
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300462": {
-   "pledge_ratio": 1.06,
+  "002581": {
+   "pledge_ratio": 10.64,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -587,28 +582,8 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300326": {
-   "pledge_ratio": 6.36,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "603789": {
-   "pledge_ratio": 7.86,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "600107": {
-   "pledge_ratio": 1.26,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "603843": {
-   "pledge_ratio": 28.77,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "603398": {
-   "pledge_ratio": 12.79,
+  "300462": {
+   "pledge_ratio": 1.06,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -617,9 +592,29 @@
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
   },
-  "605199": {
-   "pledge_ratio": 35.03,
-   "trade_date": "2026-11-20",
+  "603789": {
+   "pledge_ratio": 7.86,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "603843": {
+   "pledge_ratio": 28.77,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "300326": {
+   "pledge_ratio": 6.36,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "603398": {
+   "pledge_ratio": 12.79,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "600107": {
+   "pledge_ratio": 1.26,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "002620": {
@@ -627,9 +622,14 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "605199": {
+   "pledge_ratio": 30.78,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "002630": {
    "pledge_ratio": 9.44,
-   "trade_date": "2026-11-20",
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "002717": {
@@ -637,19 +637,14 @@
    "trade_date": "2026-09-11",
    "source": "中登周报(最新)"
   },
-  "002305": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2019-09-20",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
   "300198": {
    "pledge_ratio": 0.0,
    "trade_date": "2024-05-24",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "300152": {
+  "002305": {
    "pledge_ratio": 0.0,
-   "trade_date": "2024-09-20",
+   "trade_date": "2019-09-20",
    "source": "中登周报(记录停更,质押已清零)"
   },
   "300477": {
@@ -657,9 +652,9 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "600753": {
+  "300152": {
    "pledge_ratio": 0.0,
-   "trade_date": "2024-03-08",
+   "trade_date": "2024-09-20",
    "source": "中登周报(记录停更,质押已清零)"
   },
   "300716": {
@@ -675,6 +670,11 @@
   "603021": {
    "pledge_ratio": 0.0,
    "trade_date": "2024-10-25",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "600753": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2024-03-08",
    "source": "中登周报(记录停更,质押已清零)"
   },
   "300147": {
@@ -697,23 +697,13 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "002217": {
-   "pledge_ratio": 0.33,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
   "300419": {
    "pledge_ratio": 13.6,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "002424": {
-   "pledge_ratio": 17.71,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "603377": {
-   "pledge_ratio": 18.32,
+  "002217": {
+   "pledge_ratio": 0.33,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -722,33 +712,33 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "603959": {
-   "pledge_ratio": 6.06,
-   "trade_date": "2026-11-20",
+  "603377": {
+   "pledge_ratio": 18.32,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
-  },
-  "603869": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2024-05-24",
-   "source": "中登周报(记录停更,质押已清零)"
   },
   "603828": {
    "pledge_ratio": 22.77,
-   "trade_date": "2026-11-20",
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300205": {
-   "pledge_ratio": 9.99,
+  "603959": {
+   "pledge_ratio": 6.06,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "002424": {
+   "pledge_ratio": 17.71,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "000615": {
+   "pledge_ratio": 9.62,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "002822": {
    "pledge_ratio": 18.89,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "000615": {
-   "pledge_ratio": 9.62,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -757,18 +747,18 @@
    "trade_date": "2023-04-28",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "600543": {
+  "300205": {
+   "pledge_ratio": 9.99,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "603869": {
    "pledge_ratio": 0.0,
-   "trade_date": "2020-01-17",
+   "trade_date": "2024-05-24",
    "source": "中登周报(记录停更,质押已清零)"
   },
   "002816": {
    "pledge_ratio": 3.3,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "300167": {
-   "pledge_ratio": 0.52,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -777,13 +767,23 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "300167": {
+   "pledge_ratio": 0.52,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "600543": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2020-01-17",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
   "300555": {
    "pledge_ratio": 7.85,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "300301": {
-   "pledge_ratio": 0.11,
+  "600136": {
+   "pledge_ratio": 9.4,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -792,9 +792,14 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "600136": {
-   "pledge_ratio": 9.4,
-   "trade_date": "2026-11-20",
+  "300301": {
+   "pledge_ratio": 0.11,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "002485": {
+   "pledge_ratio": 68.5,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "002211": {
@@ -802,23 +807,8 @@
    "trade_date": "2020-11-20",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "002485": {
-   "pledge_ratio": 68.5,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
   "300338": {
    "pledge_ratio": 6.16,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "603729": {
-   "pledge_ratio": 13.02,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "000609": {
-   "pledge_ratio": 8.02,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -827,18 +817,13 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "600239": {
-   "pledge_ratio": 20.49,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "002168": {
-   "pledge_ratio": 5.9,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
   "300044": {
    "pledge_ratio": 7.97,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "000609": {
+   "pledge_ratio": 8.02,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -847,23 +832,38 @@
    "trade_date": "2024-11-08",
    "source": "中登周报(记录停更,质押已清零)"
   },
+  "002168": {
+   "pledge_ratio": 5.9,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "603729": {
+   "pledge_ratio": 13.02,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
   "600365": {
    "pledge_ratio": 13.84,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "002592": {
-   "pledge_ratio": 15.14,
-   "trade_date": "2026-11-20",
+  "600239": {
+   "pledge_ratio": 20.49,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "600734": {
-   "pledge_ratio": 0.12,
-   "trade_date": "2026-11-20",
+  "002650": {
+   "pledge_ratio": 19.51,
+   "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
   "002719": {
    "pledge_ratio": 16.29,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "002592": {
+   "pledge_ratio": 15.14,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -872,8 +872,8 @@
    "trade_date": "2025-07-11",
    "source": "中登周报(记录停更,质押已清零)"
   },
-  "002650": {
-   "pledge_ratio": 19.51,
+  "600734": {
+   "pledge_ratio": 0.12,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -899,41 +899,11 @@
   },
   "002501": {
    "pledge_ratio": 9.96,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "000972": {
-   "pledge_ratio": 7.73,
    "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "000820": {
-   "pledge_ratio": 17.88,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "000911": {
-   "pledge_ratio": 17.49,
-   "trade_date": "2026-11-20",
    "source": "中登周报(最新)"
   },
   "002102": {
    "pledge_ratio": 4.15,
-   "trade_date": "2026-11-27",
-   "source": "中登周报(最新)"
-  },
-  "000752": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2026-08-28",
-   "source": "中登周报(记录停更,质押已清零)"
-  },
-  "600568": {
-   "pledge_ratio": 25.49,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
-  "600289": {
-   "pledge_ratio": 37.2,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
@@ -942,25 +912,40 @@
    "trade_date": "2024-01-12",
    "source": "中登周报(记录停更,质押已清零)"
   },
+  "000972": {
+   "pledge_ratio": 7.73,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "000820": {
+   "pledge_ratio": 17.88,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "000911": {
+   "pledge_ratio": 17.49,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "000752": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2026-08-28",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
   "000010": {
    "pledge_ratio": 11.27,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
-  "600243": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2026-04-24",
-   "source": "中登周报(记录停更,质押已清零)"
+  "600289": {
+   "pledge_ratio": 37.2,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
   },
   "600530": {
    "pledge_ratio": 12.14,
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
-  },
-  "600119": {
-   "pledge_ratio": 0.0,
-   "trade_date": "2019-11-22",
-   "source": "中登周报(记录停更,质押已清零)"
   },
   "600238": {
    "pledge_ratio": 0.0,
@@ -972,6 +957,16 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "600568": {
+   "pledge_ratio": 25.49,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "600243": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2026-04-24",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
   "600084": {
    "pledge_ratio": 29.62,
    "trade_date": "2026-11-27",
@@ -982,22 +977,27 @@
    "trade_date": "2026-11-27",
    "source": "中登周报(最新)"
   },
+  "600119": {
+   "pledge_ratio": 0.0,
+   "trade_date": "2019-11-22",
+   "source": "中登周报(记录停更,质押已清零)"
+  },
+  "600265": {
+   "pledge_ratio": 2.5,
+   "trade_date": "2026-11-27",
+   "source": "中登周报(最新)"
+  },
+  "200016": {
+   "pledge_ratio": 0.0,
+   "trade_date": "",
+   "source": "中登周报(无记录=无质押)"
+  },
   "200056": {
    "pledge_ratio": 0.0,
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
   },
-  "600265": {
-   "pledge_ratio": 2.5,
-   "trade_date": "2026-11-20",
-   "source": "中登周报(最新)"
-  },
   "200488": {
-   "pledge_ratio": 0.0,
-   "trade_date": "",
-   "source": "中登周报(无记录=无质押)"
-  },
-  "200016": {
    "pledge_ratio": 0.0,
    "trade_date": "",
    "source": "中登周报(无记录=无质押)"
